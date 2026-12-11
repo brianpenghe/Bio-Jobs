@@ -720,14 +720,14 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 <details>
 <summary>🌍 Europe</summary>
 
-- 🇦🇹 [Full Professor — Microbial Biotechnology, BOKU University, Vienna](https://www.nature.com/naturecareers/job/12867379/full-professor-of-microbial-biotechnology/) · closes 2027-01-10  
+- 🇩🇪 [Junior Group Leader (× multiple; ≈ Assistant Professor) — Therapeutic Bioengineering (molecular / cellular-immunological / AI-driven), Max Delbrück Center Bioengineering Innovation Center, Berlin](https://www.mdc-berlin.de/career/jobs/group-leader-positions-therapeutic-bioengineering-mfd-0) · closes 2027-01-04 · start ~2027-07-01 · inquire: [faculty-recruitment@mdc-berlin.de](mailto:faculty-recruitment@mdc-berlin.de) · [Nature Careers ad](https://www.nature.com/naturecareers/job/12867087/group-leader-positions-in-therapeutic-engineering/)  
+- 🇦🇹 [Full Professor — Microbial Biotechnology, BOKU University, Vienna](https://www.nature.com/naturecareers/job/12867379/full-professor-of-microbial-biotechnology/) · closes 2027-01-10
 - 🇧🇪 [Professor — Trypanosoma, Institute of Tropical Medicine, Antwerp](https://www.nature.com/naturecareers/job/12866481/professor-trypanosoma/) · closes 2027-01-05  
 - 🇨🇭 [Assistant Professor (tenure-track) — Immune Defence, ETH Zurich, Zurich](https://www.nature.com/naturecareers/job/12866936/assistant-professor-tenure-track-of-immune-defence/) · closes 2027-01-18  
 - 🇨🇭 [Hosting SNSF Starting Grant applicants — Department of Biomedical Sciences, University of Lausanne, Lausanne](https://jobs.sciencecareers.org/job/681157/hosting-snsf-starting-grant-applicants/) · closes 2027-01-06  
 - 🇨🇭 [Professor — Microbiology (80–100%), University of Fribourg, Fribourg](https://www.nature.com/naturecareers/job/12832232/professor-in-microbiology-80-100-percent-/) · closes 2027-01-31  
 - 🇩🇪 [Full Professor (W3) — AI-Enabled Systems Medicine, University of Cologne, Cologne](https://www.nature.com/naturecareers/job/12867179/full-professor-w3-ai-enabled-systems-medicine/) · closes 2026-12-25  
 - 🇩🇪 [Full Professor (W3) — Membrane Biochemistry, Friedrich-Alexander-Universität Erlangen-Nürnberg, Erlangen](https://www.nature.com/naturecareers/job/12866815/full-professor-of-membrane-biochemistry-salary-group-w3-/) · closes 2027-01-08  
-- 🇩🇪 [Group Leader — Therapeutic Engineering, Max Delbrück Center, Berlin](https://www.nature.com/naturecareers/job/12867087/group-leader-positions-in-therapeutic-engineering/) · closes 2027-01-04  
 - 🇩🇪 [Research Group Leader — Cardiovascular Biology, HI-TAC / Max Delbrück Center, Heidelberg](https://www.nature.com/naturecareers/job/12866941/hi-tac-seeks-research-group-leaders-in-the-field-of-cardiovascular-biology/) · closes 2027-01-08  
 - 🇩🇪 [Junior Group Leader — Computational Molecular Life Sciences, Heidelberg Institute for Theoretical Studies (HITS), Heidelberg](https://www.nature.com/naturecareers/job/12866851/junior-group-leader-in-computational-molecular-life-sciences-m-f-x-/) · closes 2026-12-17  
 - 🇩🇪 [University Professor — Freshwater Science, Freie Universität Berlin, Berlin](https://www.nature.com/naturecareers/job/12867346/university-professor-of-freshwater-science-/) · closes 2027-01-30  
