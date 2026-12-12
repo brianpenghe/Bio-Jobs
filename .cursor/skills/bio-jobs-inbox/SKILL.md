@@ -9,12 +9,12 @@ description: >-
 
 # Bio-Jobs inbox → README
 
-## Paths
+## Paths relative to the repository root
 
 | Role | Path |
 |------|------|
-| Repo / README | `/Users/phe/Library/CloudStorage/OneDrive-UCSF/Documents/Bio-Jobs/README.md` |
-| Inbox | `/Users/phe/Library/CloudStorage/OneDrive-UCSF/Documents/Bio-Jobs-Inbox/` |
+| Repo / README | `./README.md` |
+| Inbox | `../Bio-Jobs-Inbox/` |
 
 Inbox holds `.txt` email dumps (often Outlook/"AQMk…" filenames). User may say "jobs folder" or "job folder" — that means this inbox.
 
@@ -40,7 +40,7 @@ From each inbox file, unwrap `urldefense` links and collect:
 - `https://www.nature.com/naturecareers/job/{id}/{slug}/`
 - `https://jobs.sciencecareers.org/job/{id}/{slug}/`
 
-Ignore logos, search, unsubscribe, beacons. Prefer clean URLs without TrackID query params.
+Ignore logos, search, unsubscribe, beacons. Remove personal tracking, alert, session and share parameters. Keep public identifiers required to open the job. Never publish inbox contents or local paths.
 
 ### Dedup / skip
 

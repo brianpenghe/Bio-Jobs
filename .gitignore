@@ -1,1 +1,11 @@
 .DS_Store
+
+# Local inbox exports, credentials and logs
+/Bio-Jobs-Inbox/
+AAMk*.txt
+AQMk*.txt
+.env
+.env.*
+*.pem
+*.key
+*.log

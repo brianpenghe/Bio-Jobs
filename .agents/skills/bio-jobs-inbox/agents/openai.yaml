@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bio-Jobs Inbox"
+  short_description: "Curate job alerts for the Bio-Jobs README"
+  default_prompt: "Use $bio-jobs-inbox to update Bio-Jobs from the job folder."

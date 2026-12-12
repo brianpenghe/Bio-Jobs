@@ -1,0 +1,59 @@
+{
+	"folders": [
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"workbench.colorTheme": "Cursor Light",
+		"workbench.colorCustomizations": {
+			"foreground": "#000000",
+			"descriptionForeground": "#222222",
+			"titleBar.activeBackground": "#E8C547",
+			"titleBar.activeForeground": "#000000",
+			"titleBar.inactiveBackground": "#D4B03A",
+			"titleBar.inactiveForeground": "#222222",
+			"activityBar.background": "#E8C547",
+			"activityBar.foreground": "#000000",
+			"activityBar.inactiveForeground": "#444444",
+			"activityBarBadge.background": "#8B6914",
+			"activityBarBadge.foreground": "#FFFFFF",
+			"sideBar.background": "#F5E6A3",
+			"sideBar.foreground": "#000000",
+			"sideBarTitle.foreground": "#000000",
+			"sideBarSectionHeader.background": "#E8C547",
+			"sideBarSectionHeader.foreground": "#000000",
+			"editor.background": "#FFF8DC",
+			"editor.foreground": "#000000",
+			"editorGroupHeader.tabsBackground": "#E8C547",
+			"editorGroupHeader.noTabsBackground": "#E8C547",
+			"editorGutter.background": "#FFF8DC",
+			"editorWidget.background": "#FFF8DC",
+			"editorWidget.foreground": "#000000",
+			"input.background": "#FFFCE8",
+			"input.foreground": "#000000",
+			"input.placeholderForeground": "#444444",
+			"input.border": "#D4B03A",
+			"tab.activeBackground": "#FFF8DC",
+			"tab.activeForeground": "#000000",
+			"tab.inactiveBackground": "#E8C547",
+			"tab.inactiveForeground": "#222222",
+			"tab.border": "#D4B03A",
+			"panel.background": "#F5E6A3",
+			"panel.border": "#D4B03A",
+			"panelTitle.activeForeground": "#000000",
+			"panelTitle.inactiveForeground": "#444444",
+			"terminal.background": "#FFF8DC",
+			"terminal.foreground": "#000000",
+			"breadcrumb.background": "#FFF8DC",
+			"breadcrumb.foreground": "#000000",
+			"list.activeSelectionForeground": "#000000",
+			"list.inactiveSelectionForeground": "#000000",
+			"list.focusForeground": "#000000",
+			"list.hoverForeground": "#000000",
+			"statusBar.background": "#E8C547",
+			"statusBar.foreground": "#000000",
+			"statusBar.noFolderBackground": "#E8C547"
+		}
+	}
+}
