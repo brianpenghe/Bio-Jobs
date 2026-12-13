@@ -22,6 +22,28 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 <details>
 <summary>🌎 North America</summary>
 
+- 🇺🇸 [Assistant / Associate / Full Professor — Maple Science, University of Vermont, Burlington, VT](https://www.nature.com/naturecareers/job/12867698/assistant-associate-full-professor-maple-science/) · review begins 2027-01-04  
+- 🇺🇸 [Assistant / Associate Professor (tenure-track) — Molecular and Cellular Pharmacology, University of Miami Miller School of Medicine, Miami, FL](https://www.nature.com/naturecareers/job/12867659/assistant-associate-professor-tenure-track/) · closes 2027-01-30  
+- 🇺🇸 [Assistant Professor — Bioinformatics and Computational Biology, University of Maryland, Baltimore County, Catonsville, MD](https://jobs.sciencecareers.org/job/681559/assistant-professor-in-bioinformatics-and-computational-biology/)  
+- 🇨🇦 [BC Leadership Chair and Director, Genome BC Proteomics Centre — Associate / Full Professor, University of Victoria, Victoria, BC](https://jobs.sciencecareers.org/job/681554/bc-leadership-chair-/)  
+- 🇺🇸 [Associate / Full Professor (tenured) — Immunology, University of Pittsburgh School of Medicine and UPMC Hillman Cancer Center, Pittsburgh, PA](https://jobs.sciencecareers.org/job/681549/rofessor-or-associate-professor-tenured-faculty-position-in-immunology-/)  
+- 🇺🇸 [Assistant / Associate Professor — Structural & Molecular Biosciences, University of Cincinnati College of Medicine, Cincinnati, OH](https://jobs.sciencecareers.org/job/681547/asst-assoc-professor-com-dept-of-biomedical-sciences-div-of-structural-and-molecular-biosciences/)  
+- 🇺🇸 [Assistant Professor — Physiology, Midwestern University, Downers Grove, IL](https://jobs.sciencecareers.org/job/681544/assistant-professor-il-physiology/)  
+- 🇨🇦 [Assistant Professor (tenure-track) — B Cell Immunology, McGill University, Montréal, QC](https://mcgill.wd3.myworkdayjobs.com/McGill_Careers/job/Life-Sciences-Bldg-/Assistant-Professor--Tenure-Track---Department-of-Microbiology-and-Immunology--L001767-_JR0000083806)  
+- 🇺🇸 [Faculty — Biomedical Sciences (Physiology), Mercer University, Columbus, GA](https://merceruniversity.wd1.myworkdayjobs.com/en-US/external/job/Columbus-GA--31901/Faculty--Biomedical-Sciences---Physiology_F27-063)  
+- 🇺🇸 [Assistant Professor (tenure-track) — Biological Sciences, Marquette University, Milwaukee, WI](https://jobs.sciencecareers.org/job/681527/assistant-professor-of-biological-sciences-tenure-track-/) · review begins 2027-01-15  
+- 🇺🇸 [Assistant Professor (tenure-track) — Plant Biology, University of Alabama, Tuscaloosa, AL](https://jobs.sciencecareers.org/job/681524/assistant-professor-of-plant-biology-in-biological-sciences/)  
+- 🇺🇸 [Tenure-track faculty (Assistant / Associate Professor) — Center for Inflammation & Lung Research, Lewis Katz School of Medicine, Temple University, Philadelphia, PA](https://lksomphysiciancareers-temple.icims.com/jobs/2047/center-for-inflammation-%26-lung-research--tenure-track-faculty/job)  
+- 🇺🇸 [Biology Faculty (three searches) — microbiome and symbiosis, molecular/cellular biology and neuroscience, and quantum biology, University of Miami, Miami, FL](https://jobs.sciencecareers.org/job/681522/three-open-positions-in-biology-at-the-university-of-miami/) · priority date 2026-12-15  
+- 🇺🇸 [Herbert and Florence Irving Professorship (open rank) — computer science in cancer research, Barnard College, New York, NY](https://barnard.wd1.myworkdayjobs.com/en-US/Faculty/details/Herbert-and-Florence-Irving-Assistant-Associate-Professor-of-Computer-Science_JR2026456) · review begins 2027-01-04  
+- 🇺🇸 [Chair and Professor — Biological Sciences, Auburn University, Auburn, AL](https://jobs.sciencecareers.org/job/681503/chair-and-professor-department-of-biological-sciences/) · review begins 2027-01-15  
+- 🇺🇸 [Assistant / Associate Professor — Trivedi Institute for Space and Global Biomedicine, University of Pittsburgh School of Medicine, Pittsburgh, PA](https://www.nature.com/naturecareers/job/12867484/faculty-professor-associate-full-time/)  
+- 🇺🇸 [Tenured Faculty — Chemical Biology, Department of Chemistry, Johns Hopkins University, Baltimore, MD](https://apply.interfolio.com/197247) · review begins 2027-02-01  
+- 🇺🇸 [Department Chairs (two searches) — Biochemistry & Molecular Biology and Microbiology, Howard University College of Medicine, Washington, DC](https://jobs.sciencecareers.org/job/681492/chair-dept-of-biochemistry-and-molecular-biology-and-chair-dept-of-microbiology/)  
+- 🇺🇸 [Assistant / Associate / Full Professor — Cellular and Molecular Biology, UT Tyler School of Medicine, Tyler, TX](https://jobs.sciencecareers.org/job/681480/assistant-associate-full-professor-/)  
+- 🇺🇸 [Assistant Professor — Biomedical Sciences, Eastern Kentucky University, Richmond, KY](https://careers.eku.edu/jobs/assistant-professor-of-biomedical-sciences-richmond-campus-kentucky-united-states)  
+- 🇺🇸 [Empire Innovation Program Faculty — Biochemistry & Molecular Biology, SUNY Upstate Medical University, Syracuse, NY](https://careers.upstate.edu/cw/en-us/job/519551)  
+- 🇺🇸 [Assistant / Associate Professor — Anatomy and Neurobiology, UC Irvine, Irvine, CA](https://recruit.ap.uci.edu/JPF10451)  
 - 🇺🇸 [Tenure-track Faculty (open rank) — Microbial Immunology / host–microbe interactions, Department of Microbiology & Immunology / Immunological Institute of Science, University of Rochester Medical Center, Rochester, NY](https://www.nature.com/naturecareers/job/12867436/tenure-track-faculty-/) · closes 2027-02-01  
 - 🇺🇸 [Tenure-track Assistant / Associate Professor — Physiology (cardiovascular / renal), Department of Physiology, University of Tennessee Health Science Center, Memphis, TN](https://fa-ewlq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7741/) · closes 2027-02-01 · inquire: [cmoor209@uthsc.edu](mailto:cmoor209@uthsc.edu) · [Nature Careers ad](https://www.nature.com/naturecareers/job/12867437/tenure-track-assistant-associate-professor-of-physiology/)  
 - 🇺🇸 [Faculty (Associate / Full Professor) — Interventional Genomics in Treatment of Pediatric Disease (gene therapy / hematology / stem cell / pediatric oncology), Cleveland Clinic Research / Pediatric Diseases Institute, Cleveland, OH](https://www.nature.com/naturecareers/job/12867386/faculty-recruitment-in-interventional-genomics-in-treatment-of-pediatric-disease-/) · closes 2027-01-31 · inquire: [fairchr@ccf.org](mailto:fairchr@ccf.org)  
@@ -96,7 +118,6 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 - 🇺🇸 [Assistant Professor — research, mentorship, and teaching, University of Tennessee Health Science Center, Memphis, TN](https://jobs.sciencecareers.org/job/681250/assistant-professor/) · closes 2027-01-13  
 - 🇺🇸 [Assistant Professor (tenure-track) — Comparative Biomedical Sciences, LSU School of Veterinary Medicine, Baton Rouge, LA](https://jobs.sciencecareers.org/job/681274/assistant-professor/) · closes 2026-12-18  
 - 🇺🇸 [Assistant Professor (tenure-track) — Biological Sciences, University of Memphis, Memphis, TN](https://jobs.sciencecareers.org/job/681207/assistant-professor-tenure-track-biological-sciences-the-university-of-memphis/) · closes 2026-12-07  
-- 🇺🇸 [Assistant / Associate Professor (tenure-track) — Molecular and Cellular Pharmacology, University of Miami Miller School of Medicine, Miami, FL](https://jobs.sciencecareers.org/job/681429/assistant-or-associate-professor-tenure-track/) · closes 2027-01-30  
 
 - 🇺🇸 [Assistant Professor (tenure-track) — precision livestock management (sensing, monitoring, and AI), Department of Animal Science, University of California, Davis, Davis, CA](https://recruit.ucdavis.edu/JPF07963) · next review 2027-01-05 · closes 2027-06-04 · [Science Careers ad](https://jobs.sciencecareers.org/job/681095/assistant-professor-of-precision-livestock-management/)  
 - 🇺🇸 [Associate / Full Professor — human translational infectious disease and immunology, Vaccine & Gene Therapy Institute (VGTI), Oregon Health & Science University, Portland / Beaverton, OR](https://www.nature.com/naturecareers/job/12866370/associate-professor-or-professor-human-translational-infectious-disease-and-immunology/) · closes 2027-02-01 · [Science Careers ad](https://jobs.sciencecareers.org/job/681092/associate-professor-to-professor-human-translational-infectious-disease-and-immunology/)  
@@ -301,7 +322,6 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 - 🇺🇸 [Assistant Professor — Biology (Microbiology), William & Mary, Williamsburg, VA](https://jobs.sciencecareers.org/job/680228/assistant-proferssor-of-biology-microbiology-/)  
 - 🇺🇸 [Joint Tenure-Track Faculty — Biomedical Engineering and Materials Science & Engineering, Cornell University, Ithaca, NY](https://jobs.sciencecareers.org/job/680231/joint-tenure-track-faculty-biomedical-engineering-and-materials-science-and-engineering/)  
 - 🇨🇦 [Assistant Professor (tenure-track) — Multiparametric Physiologic Metabolism, UBC Cellular & Physiological Sciences / Biochemistry & Molecular Biology, Vancouver](https://jobs.sciencecareers.org/job/680237/assistant-professor-tenure-track-in-multiparametric-physiologic-metabolism/)  
-- 🇺🇸 [Faculty — Biomedical Sciences (Physiology), Mercer University, Columbus, GA](https://jobs.sciencecareers.org/job/680244/faculty-biomedical-sciences-physiology/)  
 - 🇺🇸 [Faculty — Biomedical Sciences (Immunology), Mercer University, Macon, GA](https://jobs.sciencecareers.org/job/680246/faculty-biomedical-sciences-immunology/)  
 - 🇺🇸 [Assistant Professor — Biochemistry & Structural Biology, Stony Brook University, Stony Brook, NY](https://jobs.sciencecareers.org/job/680247/assistant-professor-biochemistry-and-structural-biology/)  
 - 🇺🇸 [Assistant Professor — Biochemistry and Cell Biology (Aging / Infectious Disease; tenure-track), Stony Brook University, Stony Brook, NY](https://jobs.sciencecareers.org/job/680248/assistant-professor-biochemistry-and-cell-biology-aging-infectious-disease-tenure-track-/)  
@@ -403,7 +423,6 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 - 🇺🇸 [Tenure-track Assistant Professor — Evolutionary Ecology, University of Iowa, Iowa City, IA](https://jobs.sciencecareers.org/job/679870/tenure-track-assistant-professor-in-evolutionary-ecology/)  
 - 🇺🇸 [Assistant or Associate Professor — Microbiology, University of Illinois, Urbana, IL](https://jobs.sciencecareers.org/job/679884/assistant-or-associate-professor-/)  
 - 🇺🇸 [Assistant Professor — Biology, North Central College, Naperville, IL](https://jobs.sciencecareers.org/job/679873/assistant-professor-of-biology/)  
-- 🇺🇸 [Assistant Professor — Physiology, Midwestern University, Downers Grove, IL](https://jobs.sciencecareers.org/job/679880/assistant-professor-il-physiology/)  
 - 🇺🇸 [Assistant Professor — Biology (Genetics), Trinity College, Hartford, CT](https://jobs.sciencecareers.org/job/679885/assistant-professor-of-biology-genetics-/)  
 - 🇨🇦 [Assistant or Associate Professor — Vaccinology or Biologics, University of Manitoba, Winnipeg](https://jobs.sciencecareers.org/job/679829/assistant-or-associate-professor-in-vaccinology-or-biologics/)  
 - 🇺🇸 [Faculty Positions in Basic and Translational Research — Sloan Kettering Institute, Memorial Sloan Kettering Cancer Center, New York, NY](https://jobs.sciencecareers.org/job/679813/faculty-positions-in-basic-and-translational-research-sloan-kettering-institute/)  
@@ -638,7 +657,6 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 - 🇺🇸 [Instructor (Research) — aging, neuroinflammation & neurodegeneration, Department of Pharmacology and Experimental Neuroscience, University of Nebraska Medical Center, Omaha, NE](https://jobs.sciencecareers.org/job/679018/instructor-research-/)  
 - 🇨🇦 [Canada Research Chair (CRC) Tier 1 — mass spectrometry ‘omics for novel therapeutics, Schulich School of Medicine & Dentistry, Western University, London, ON](https://jobs.sciencecareers.org/job/678981/canada-research-chair-crc-tier-1-in-mass-spectrometry-omics-for-novel-therapeutics/)  
 - 🇺🇸 [Immunology Chair, Tufts University School of Medicine, Boston, MA](https://jobs.sciencecareers.org/job/678980/immunology-chair/)  
-- 🇺🇸 [Tenure-track faculty (Assistant / Associate Professor) — Center for Inflammation & Lung Research, Lewis Katz School of Medicine, Temple University, Philadelphia, PA](https://jobs.sciencecareers.org/job/678966/tenure-track-faculty-assistant-or-associate-professor-/)  
 - 🇺🇸 [Assistant / Associate Professor (tenure-track) — Columbia Institute for CiCET, Columbia University, New York, NY](https://www.nature.com/naturecareers/job/12859317/assistant-professor-associate-professor-tenure-track-in-columbia-institute-for-cicet/)  
 - 🇺🇸 [Assistant Professor of Biochemistry — protein homeostasis, University of Massachusetts Amherst, Amherst, MA](https://jobs.sciencecareers.org/job/678912/assistant-professor-of-biochemistry-protein-homeostasis/)  
 - 🇺🇸 [Assistant / Associate / Full Professor, University of Colorado Anschutz Medical Campus, Aurora, CO](https://jobs.sciencecareers.org/job/678921/assistant-associate-full-professor/)  
@@ -720,6 +738,12 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 <details>
 <summary>🌍 Europe</summary>
 
+- 🇩🇪 [Junior Research Group Leader — Center for Plant Molecular Biology, University of Tübingen, Tübingen](https://www.nature.com/naturecareers/job/12867612/junior-research-group-leader/)  
+- 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Senior Group Leader, Industry — plant biotechnology, Plant Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://www.nature.com/naturecareers/job/12867564/senior-group-leader-industry-plant-biology-institute-/)  
+- 🇬🇧 [Research Group Leader (tenured or tenure-track) — Protein and Nucleic Acid Chemistry, MRC Laboratory of Molecular Biology, Cambridge](https://jobs.sciencecareers.org/job/681537/research-group-leader-pnac/) · priority date 2027-01-10  
+- 🇩🇪 [Full Professor (W3) — Pediatric Pulmonology, Medical Faculty Mannheim, Heidelberg University, Mannheim](https://www.nature.com/naturecareers/job/12867555/full-professorship-w3-for-pediatric-pulmonology-f-m-d-/) · closes 2026-12-24  
+- 🇩🇪 [Principal Investigator Scientist — Experimental Metabolic Health, Institute of Experimental Genetics, Helmholtz Munich, Germany](https://www.nature.com/naturecareers/job/12867589/principal-investigator-scientist-f-m-x-experimental-metabolic-health/)  
+- 🇩🇰 [Assistant Professor (tenure-track) — green and blue biorefinery, starch and fibre valorisation, Aarhus University, Denmark](https://www.nature.com/naturecareers/job/12867579/tenure-track-assistant-professor-in-green-and-blue-biorefinery-with-focus-on-starch-and-fibre-val-/) · closes 2027-01-05  
 - 🇩🇪 [Junior Group Leader (× multiple; ≈ Assistant Professor) — Therapeutic Bioengineering (molecular / cellular-immunological / AI-driven), Max Delbrück Center Bioengineering Innovation Center, Berlin](https://www.mdc-berlin.de/career/jobs/group-leader-positions-therapeutic-bioengineering-mfd-0) · closes 2027-01-04 · start ~2027-07-01 · inquire: [faculty-recruitment@mdc-berlin.de](mailto:faculty-recruitment@mdc-berlin.de) · [Nature Careers ad](https://www.nature.com/naturecareers/job/12867087/group-leader-positions-in-therapeutic-engineering/)  
 - 🇦🇹 [Full Professor — Microbial Biotechnology, BOKU University, Vienna](https://www.nature.com/naturecareers/job/12867379/full-professor-of-microbial-biotechnology/) · closes 2027-01-10
 - 🇧🇪 [Professor — Trypanosoma, Institute of Tropical Medicine, Antwerp](https://www.nature.com/naturecareers/job/12866481/professor-trypanosoma/) · closes 2027-01-05  
@@ -749,7 +773,6 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 - 🇩🇪 [Professorship (W2, 6-year tenure track) — Cellular Structural Biology (macromolecular assemblies, molecular recognition, gene regulation; advanced imaging), Ludwig-Maximilians-Universität München (LMU), Munich](https://www.nature.com/naturecareers/job/12865715/professorship-w2-of-cellular-structural-biology-6-years-tenure-track-/) · closes 2026-11-11  
 - 🇩🇪 [Professorship (W2, 6-year tenure track) — Computational Plant Systematics (plant evolution, adaptation, taxonomy), Ludwig-Maximilians-Universität München (LMU), Munich](https://www.nature.com/naturecareers/job/12865714/professorship-w2-of-computational-plant-systematics-6-years-tenure-track-/) · closes 2026-11-11  
 - 🇧🇪 [Associate Professor / Professor — Molecular Translational Research, Biomedical Research Institute (BIOMED), Hasselt University, Diepenbeek](https://www.nature.com/naturecareers/job/12865604/associate-professor-professor-molecular-translational-research/) · closes 2026-12-11  
-- 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Senior Group Leader, Industry — plant biotechnology, Plant Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://www.nature.com/naturecareers/job/12865553/senior-group-leader-industry-plant-biology-institute-/) · closes 2026-12-08  
 - 🇩🇰 [Assistant Professor — plant-microbe interactions (barley genome & root microbiome), Department of Agroecology, Aarhus University, Aarhus](https://www.nature.com/naturecareers/job/12865433/assistant-professor-in-plant-microbe-interactions/) · closes 2026-11-05  
 - 🇩🇰 [Professor or Associate Professor and Research Group Leader — molecular mechanisms of diabetes, Biotech Research and Innovation Centre (BRIC), University of Copenhagen, Copenhagen](https://www.nature.com/naturecareers/job/12865336/professor-or-asso-prof-and-research-group-leader-with-focus-on-molecular-mechanisms-of-diabetes/) · closes 2026-11-15  
 - 🇫🇷 [Interdisciplinary Group Leader — Chemistry of Biological Systems, Université Côte d'Azur, Nice](https://www.nature.com/naturecareers/job/12865042/call-for-an-interdisciplinary-group-leader-in-chemistry-of-biological-systems/)  
@@ -857,6 +880,8 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 <details>
 <summary>🌏 Asia & Oceania</summary>
 
+- 🇹🇼 [Faculty — Institute of Biochemical Sciences, National Taiwan University, Taipei](https://jobs.sciencecareers.org/job/681474/institute-of-biochemical-sciences-national-taiwan-university-faculty-position-announcement/) · closes 2027-01-19  
+- 🇨🇳 [Faculty — International Center for Aging and Cancer, Hainan Medical University, Haikou, Hainan](https://www.nature.com/naturecareers/job/12867459/faculty-positions-in-international-center-for-aging-and-cancer-/)  
 - 🇨🇳 [Faculty (Assistant / Associate / Full Professor) — Biomedical Sciences / Biomedical Informatics / Intelligent Healthcare, Zhejiang University–University of Edinburgh Institute (ZJE), Haining, Zhejiang](https://www.nature.com/naturecareers/job/12867313/faculty-positions-in-biomedical-sciences-biomedical-informatics-intelligent-healthcare/) · closes 2027-12-03  
 - 🇨🇳 [Open PI Positions (Senior / PI / Junior PI) — biomedical frontier research (neuroscience, immunology, Cryo-ET, multi-omics, biomaterials, reproductive / developmental biology), Shenzhen Medical Academy of Research and Translation (SMART), Shenzhen](https://www.nature.com/naturecareers/job/12867414/open-pi-positions-at-smart/) · closes 2028-02-03  
 - 🇮🇱 [Tenure-track Faculty, Faculty of Medicine, Bar-Ilan University, Israel](https://www.nature.com/naturecareers/job/12866894/tenure-track-faculty-/) · closes 2027-02-16  
@@ -996,6 +1021,11 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 <details>
 <summary>🌎 North America</summary>
 
+- 🇵🇦 [Research Biologist (GS-0401-13) — Smithsonian Tropical Research Institute, Panama City, Panama](https://www.nature.com/naturecareers/job/12867699/research-biologist-gs-0401-13-/) · closes 2027-02-10  
+- 🇺🇸 [Staff Research Associate III — Women’s Cancer Immunotherapy Research, UCLA, Los Angeles, CA](https://jobs.sciencecareers.org/job/681564/staff-research-associate-iii-women-s-cancer-immunotherapy-research/)  
+- 🇺🇸 [Staff Research Associate II — Women’s Cancer Immunotherapy Research, UCLA, Los Angeles, CA](https://jobs.sciencecareers.org/job/681563/staff-research-associate-ii-women-s-cancer-immunotherapy-research/)  
+- 🇺🇸 [Scientific Expert (remote contract) — AI evaluation for life sciences, Tacit Labs, San Francisco, CA](https://jobs.sciencecareers.org/job/681561/scientific-expert/)  
+- 🇺🇸 [Senior Biologist — Stream Maintenance Program, Valley Water, San Jose, CA](https://www.governmentjobs.com/careers/scvwd/jobs/5570632/senior-biologist-stream-maintenance-program) · closes 2026-12-20  
 - 🇺🇸 [Associate Research Scientist — Digestive and Liver Diseases, Columbia University Irving Medical Center, New York, NY](https://jobs.sciencecareers.org/job/681126/associate-research-scientist-digestive-and-liver-diseases/) · closes 2026-12-05  
 - 🇺🇸 [Scientist — molecular genetics (single-cell / spatial transcriptomics and neuroimmunology), Boston Children's Hospital, Boston, MA](https://jobs.sciencecareers.org/job/681190/scientist-/) · closes 2026-12-10  
 - 🇺🇸 [Virus Bioinformatics Lead (SeqPlus), Staff Scientist 1, NIH / National Library of Medicine, Bethesda, MD](https://jobs.sciencecareers.org/job/681314/virus-bioinformatics-lead-sequence-plus-seqplus-staff-scientist-1/) · closes 2027-02-17  
@@ -1710,6 +1740,7 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 <details>
 <summary>🌍 Europe</summary>
 
+- 🇬🇧 [Geneticist — Yield and Photosynthesis, Plant Biology Institute, Ellison Institute of Technology, Oxford](https://jobs.sciencecareers.org/job/681473/geneticist-yield-and-photosynthesis-plant-biology-institute/)  
 - 🇫🇮 [Chemical Biologist — Hit Finding, Orion Pharma, Espoo](https://jobs.sciencecareers.org/job/681260/chemical-biologist-hit-finding/) · closes 2026-12-17  
 - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [(Senior) Computational Genomics Scientist — Algorithms & AI/ML, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/681334/-senior-computational-genomics-scientist-algorithms-and-ai-ml/)  
 - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [AI & Automation Lead for Plant Transformation — Plant Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/681432/ai-and-automation-lead-for-plant-transformation-plant-biology-institute/) · closes 2027-01-01  
@@ -1867,6 +1898,8 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 <details>
 <summary>🌎 North America</summary>
 
+- 🇺🇸 [Postdoctoral Fellow — Spatial Biology (ML/AI for spatial multi-omics in cancer & neurodegeneration; Yuan Lab), Icahn School of Medicine at Mount Sinai, New York, NY](https://www.nature.com/naturecareers/job/12867656/postdoctoral-fellow-in-spatial-biology/)  
+- 🇺🇸 [Postdoctoral Fellow — cancer research, UC Irvine, Irvine, CA](https://jobs.sciencecareers.org/job/681532/postdoctoral-fellow/)  
 - 🇺🇸 [Computational Biologist / Postdoctoral Fellow — single-molecule epigenomics & 3D genome biology, NYU Langone Health, New York, NY](https://jobs.sciencecareers.org/job/681219/computational-biologist-postdoctoral-fellow-single-molecule-epigenomics-and-3d-genome-biology/) · closes 2027-01-11  
 - 🇺🇸 [Mass Spectrometry Scientist / Postdoctoral Researcher — Zhou Lab, Buck Institute, Novato, CA](https://jobs.sciencecareers.org/job/681203/mass-spectrometry-scientist-postdoctoral-researcher-zhou-lab/) · closes 2026-12-11  
 - 🇺🇸 [Postdoctoral Associate — Cellular and Molecular Medicine, Florida International University, Miami, FL](https://jobs.sciencecareers.org/job/681268/postdoctoral-associate-department-of-cellular-and-molecular-medicine/) · closes 2026-12-17  
@@ -1902,7 +1935,6 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 - 🇺🇸 [Postdoctoral Research Fellow — computational pediatric cancer (Gillani Lab), Dana-Farber Cancer Institute, Boston, MA](https://careers.dana-farber.org/job/2308/postdoctoral-research-fellow-computational-biologist-gillani-lab-fellowships-us-ma-boston-450-brookline-ave/) · [Science Careers ad](https://jobs.sciencecareers.org/job/680870/postdoctoral-research-fellow-computational-biologist-gillani-lab/)  
 - 🇺🇸 [Postdoctoral Scientist — lymphatic and cardiovascular valve development (Srinivasan Lab), Oklahoma Medical Research Foundation, Oklahoma City, OK](https://omrf.org/about-omrf/careers/?jobId=dfaa0ced-fe97-fdc2-700b-c87f01274246) · closes 2026-10-24 · [Science Careers ad](https://jobs.sciencecareers.org/job/680348/postdoctoral-scientist-srinivasan-lab/)  
 - 🇺🇸 [Postdoctoral Research Scientist — cancer biology (genitourinary cancers; Abate-Shen Lab), Herbert Irving Comprehensive Cancer Center / Columbia University Irving Medical Center, New York, NY](https://jobs.sciencecareers.org/job/680732/postdoctoral-research-scientist/) · closes 2026-12-13  
-- 🇺🇸 [Postdoctoral Fellow — Spatial Biology (ML/AI for spatial multi-omics in cancer & neurodegeneration; Yuan Lab), Icahn School of Medicine at Mount Sinai, New York, NY](https://www.nature.com/naturecareers/job/12865597/postdoctoral-fellow-in-spatial-biology/) · closes 2026-12-11  
 - 🇺🇸 [AMNH-RGGS Postdoctoral Research Fellowship — Richard Gilder Graduate School, American Museum of Natural History, New York, NY](https://jobs.sciencecareers.org/job/680711/amnh-rggs-postdoctoral-research-fellowship/) · deadline 2026-11-15  
 - 🇺🇸 [C.V. Starr Postdoctoral Research Associate — Princeton Neuroscience Institute, Princeton University, Princeton, NJ](https://jobs.sciencecareers.org/job/680687/c-v-starr-postdoctoral-research-associate/) · deadline 2026-11-06 via [Interfolio](https://apply.interfolio.com/194280)  
 - 🇺🇸 [VA Advanced Postdoctoral Fellowship in Women’s Health (2-year) — San Francisco VA Health Care System / UCSF, San Francisco, CA](https://psychiatry.ucsf.edu/research/fellowships/women) · research across women’s health, including PTSD, sleep, psychophysiology, inflammation, sex differences, menopause, cancer, cardiovascular risk, pain & related areas · eligible fields include MD or PhD in clinical psychology, nursing, neuroscience, health psychology, epidemiology, data science or allied health · U.S. citizenship required · review begins 2026-11-20 and continues until filled  
@@ -1965,7 +1997,6 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 - 🇺🇸 [Postdoctoral Researcher — computational biology/cancer bioinformatics, University of Arizona, Tucson, AZ](https://arizona.csod.com/ux/ats/careersite/4/home/requisition/26025?c=arizona)  
 - 🇺🇸 [POSTDOCTORAL RESEARCHER — Department of Obstetrics and Gynecology, Rodriguez Lab, UT Southwestern Medical Center, Dallas, TX](https://jobs.utsouthwestern.edu/job/23062004/postdoctoral-researcher-department-of-obstetrics-and-gynecology-rodriguez-lab-dallas-tx/)  
 - 🇺🇸 [Postdoctoral Fellow — microbiome & mucosal/hepatic immunology in PSC, Cleveland Clinic Research, Cleveland, OH](https://jobs.sciencecareers.org/job/679337/postdoctoral-fellow-microbiome-and-mucosal-hepatic-immunology-in-psc/)  
-- 🇺🇸 [Postdoctoral Fellow — cancer research, UC Irvine, Irvine, CA](https://jobs.sciencecareers.org/job/679324/postdoctoral-fellow/)  
 - 🇺🇸 [Research Fellow — NIH T32 Clinical Pharmacology Training Program, Mayo Clinic, Rochester, MN](https://jobs.sciencecareers.org/job/679336/research-fellow-nih-t32-clinical-pharmacology-training-program/)  
 - 🇺🇸 [Postdoctoral Scholar — computational biology (NSF NCEMS), Pennsylvania State University, Pennsylvania](https://jobs.sciencecareers.org/job/679300/postdoctoral-scholar-computational-biology-at-nsf-ncems/)  
 - 🇺🇸 [Postdoctoral Scholar — physics/statistical mechanics in molecular biology (NSF NCEMS), Pennsylvania State University, Pennsylvania](https://jobs.sciencecareers.org/job/679298/postdoctoral-scholar-physics-statistical-mechanics-in-molecular-biology-at-nsf-ncems/)  
@@ -2085,6 +2116,8 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 <details>
 <summary>🌍 Europe</summary>
 
+- 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Postdoctoral Research Fellow (Jamali Lab) — Generative Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/681512/postdoctoral-research-fellow-jamali-lab-generative-biology-institute/)  
+- 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Postdoctoral Research Fellow (Rehm Lab) — continuous evolution, Generative Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/681469/postdoctoral-research-fellow-rehm-lab-generative-biology-institute/) · rolling review · [lab](https://rehm.bio/)  
 - 🇪🇸 [Postdoctoral Position — Bioinformatics and Gene Regulation, CiMUS / Universidade de Santiago de Compostela, Santiago de Compostela](https://www.nature.com/naturecareers/job/12866452/postdoctoral-position-in-bioinformatics-and-gene-regulation/) · closes 2027-01-19  
 - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Postdoctoral Research Fellow (Liu Lab) — Generative Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/681220/postdoctoral-research-fellow-liu-lab-generative-biology-institute/) · closes 2026-12-13  
 - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Postdoctoral Research Fellow (Pellock Lab) — Generative Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/681415/postdoctoral-research-fellow-pellock-lab-generative-biology-institute/) · closes 2026-12-28  
@@ -2095,13 +2128,11 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Postdoctoral Scientist — Structural Studies (Dr Suyang Zhang), MRC Laboratory of Molecular Biology, Cambridge](https://jobs.sciencecareers.org/job/681180/postdoctoral-scientist-structural-studies-dr-suyang-zhang-lmb-3065/) · closes 2026-12-08  
 - 🇩🇰 [DIAS Fellow — Reproductive Rheumatology, University of Southern Denmark, Odense](https://www.nature.com/naturecareers/job/12867374/dias-fellow-in-reproductive-rheumatology/) · closes 2027-01-31  
 
-- 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Postdoctoral Research Fellow (Rehm Lab) — continuous evolution, Generative Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/681097/postdoctoral-research-fellow-rehm-lab-generative-biology-institute/) · rolling review · closes 2026-12-03 · [lab](https://rehm.bio/)  
 - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Postdoctoral Research Fellow (Chin Lab) — Generative Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/680092/postdoctoral-research-fellow-chin-lab-generative-biology-institute/)  
 - 🇩🇰 [Postdoc — engineering and production of catalytic bacterial amyloids in bacterial biofilm, iNANO / Aarhus University, Aarhus](https://jobs.sciencecareers.org/job/679601/postdoc-within-the-engineering-and-production-of-catalytic-bacter/)  
 - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [EMBL-EBI–Sanger Postdoctoral Fellowships (ESPOD) — Wellcome Genome Campus, Hinxton (2026 call)](https://www.ebi.ac.uk/research/postdocs/espods/) · closes 2026-09-27  
 - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Postdoctoral Fellow — Evolution and Generative AI (Osipova Lab), Francis Crick Institute, London](https://www.linkedin.com/jobs/view/4445536041/) · closes 2026-08-16  
 - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Postdoctoral Scientist — RNUopathies / ReNU syndrome (computational genomics & biomarkers), MRC CoRE in Therapeutic Genomics, University of Oxford, Oxford](https://www.jobs.ac.uk/job/DSG188/postdoctoral-scientist) · closes 2026-08-07  
-- 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Postdoctoral Research Fellow (Jamali Lab) — Generative Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/679342/postdoctoral-research-fellow-jamali-lab-generative-biology-institute/)  
 - 🇩🇪 [Postdoc — Institut für Auditorische Neurowissenschaften, Universitätsmedizin Göttingen, Göttingen](https://jobs.sciencecareers.org/job/679371/postdoc-positionc-institut-fuer-auditorische-neurowissenschaften/)  
 
 - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Postdoctoral Scientist — neurobiology (Truckenbrodt Lab), MRC Laboratory of Molecular Biology, Cambridge](https://jobs.sciencecareers.org/job/679303/postdoctoral-scientist-neurobiology-dr-sven-truckenbrodt-lmb-2526/)  
@@ -2144,7 +2175,7 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 <details>
 <summary>🌏 Asia & Oceania</summary>
 
-- 🇯🇵 [Advanced Postdoc — immunology / cell biology / bioinformatics / bioimaging (IFReC Advanced Postdoc Program), Immunology Frontier Research Center, The University of Osaka, Suita / Osaka](https://jobs.sciencecareers.org/job/680963/the-university-of-osaka-immunology-frontier-research-center-postdoctoral-researcher/) · closes 2026-11-30  
+- 🇯🇵 [Advanced Postdoc — immunology / cell biology / bioinformatics / bioimaging (IFReC Advanced Postdoc Program), Immunology Frontier Research Center, The University of Osaka, Suita / Osaka](https://jobs.sciencecareers.org/job/681467/the-university-of-osaka-immunology-frontier-research-center-postdoctoral-researcher/) · closes 2027-01-31  
 - 🇦🇺 [Postdoctoral Research Fellow / Research Fellow — Statistical Genomics, University of Queensland, Brisbane](https://jobs.sciencecareers.org/job/680144/postdoctoral-research-fellow-research-fellow-in-statistical-genomics/)  
 - 🇸🇬 [Senior Postdoc / Postdoc — Statisticians, Bioinformaticians or Computational Biologists, LSI Neurobiology Programme, National University of Singapore](https://www.nature.com/naturecareers/job/12864263/statisticians-bioinformaticians-or-computational-biologist-snr-postdoc-postdoc/)  
 - 🇨🇳 [Postdoctoral Fellow — Protein Nanowire Electronics for Wearable Sensors, Tsinghua University, Beijing](https://www.nature.com/naturecareers/job/12862862/postdoctoral-fellow-protein-nanowire-electronics-for-wearable-sensors-/)  
@@ -2169,6 +2200,7 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 <details>
 <summary>🌍 Europe</summary>
 
+- 🇦🇹 [Fully funded PhD positions — biology, neuroscience and other STEM fields, Institute of Science and Technology Austria, Vienna area](https://jobs.sciencecareers.org/job/681488/fully-funded-phd-positions-in-stem-bio-chem-physics-math-neuroscience-compsci/) · closes 2027-01-08  
 - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Research Assistant / PhD Studentship — Department of Zoology, University of Cambridge, Cambridge](https://www.cam.ac.uk/jobs/research-assistant-phd-studentship-fixed-term-pf49977) · closes 2026-06-26  
 - 🇩🇪 [PhD student (m/f/d), German Center for Neurodegenerative Diseases (DZNE), Langen](https://jobs.sciencecareers.org/job/678907/phd-student-m-f-d-/)  
 - 🇩🇪 [PhD position (f/m/d) — translational biochemistry & biophysics (neurogenetic disorders), University of Ulm, Ulm](https://jobs.sciencecareers.org/job/678919/phd-position-f-m-d-in-translational-biochemistry-biophysics-with-focus-on-neurogenetic-disorders/)  
@@ -2290,7 +2322,7 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 <details>
 <summary>🌍 Europe</summary>
 
-- 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Laboratory Technician — Generative Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/681201/laboratory-technician/) · closes 2026-12-11  
+- 🇬🇧 [Laboratory Technician — laboratory operations and support, Ellison Institute of Technology, Oxford](https://jobs.sciencecareers.org/job/681546/laboratory-technician/)  
 - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Laboratory Technician — Plant Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/681234/laboratory-technician-plant-biology-institute/) · closes 2026-12-14  
 - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Mass Spectrometry Technician — Plant Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/681405/mass-spectrometry-technician-plant-biology-institute/) · closes 2026-12-27  
 
@@ -2390,6 +2422,8 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 <details>
 <summary>🌍 Europe</summary>
 
+- 🇬🇧 [Business Analyst — project delivery, Ellison Institute of Technology, Oxford](https://jobs.sciencecareers.org/job/681562/business-analyst/)  
+- 🇨🇭 [Senior Lecturer (MER2) — Anatomy and Morphology, University of Lausanne and CHUV, Lausanne](https://jobs.sciencecareers.org/job/681517/senior-lecturer-mer2-100-percent-/) · closes 2027-01-06  
 - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Lecturer in Medical Science (Education Focused), University of St Andrews, St Andrews](https://www.nature.com/naturecareers/job/12866725/lecturer-in-medical-science-education-focused-/)  
 - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Team Coordinator, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/681433/team-coordinator/) · closes 2027-01-01  
 
