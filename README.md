@@ -1740,6 +1740,7 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 <details>
 <summary>🌍 Europe</summary>
 
+- 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Scientist — Image-Based Screening, Plant Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/681575/scientist-image-based-screening-plant-biology-institute/) · closes 2027-01-11  
 - 🇬🇧 [Geneticist — Yield and Photosynthesis, Plant Biology Institute, Ellison Institute of Technology, Oxford](https://jobs.sciencecareers.org/job/681473/geneticist-yield-and-photosynthesis-plant-biology-institute/)  
 - 🇫🇮 [Chemical Biologist — Hit Finding, Orion Pharma, Espoo](https://jobs.sciencecareers.org/job/681260/chemical-biologist-hit-finding/) · closes 2026-12-17  
 - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [(Senior) Computational Genomics Scientist — Algorithms & AI/ML, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/681334/-senior-computational-genomics-scientist-algorithms-and-ai-ml/)  
@@ -1749,7 +1750,6 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Genomics Bioinformatician — Plant Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/681395/genomics-bioinformatician-plant-biology-institute/)  
 - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Scientist — Advanced Genome Technologies, Plant Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/681424/scientist-advanced-genome-technologies-plant-biology-institute/) · closes 2026-12-31  
 - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Scientist — Enzymology, Plant Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/681351/scientist-enzymology-plant-biology-institute/) · closes 2026-12-22  
-- 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Scientist — Image-Based Screening, Plant Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/681236/scientist-image-based-screening-plant-biology-institute/) · closes 2026-12-14  
 - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Scientist — Molecular Biology, Plant Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/681150/scientist-molecular-biology-plant-biology-institute/) · closes 2026-12-07  
 - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Scientist — Plant Metabolic Engineering, Plant Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/681396/scientist-plant-metabolic-engineering-plant-biology-institute/) · closes 2026-12-26  
 - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Scientist — Small Molecule Chemist, Plant Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/681324/scientist-small-molecule-chemist-plant-biology-institute/)  
@@ -2116,10 +2116,10 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 <details>
 <summary>🌍 Europe</summary>
 
+- 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Postdoctoral Research Fellow (Liu Lab) — Generative Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/681572/postdoctoral-research-fellow-liu-lab-generative-biology-institute/) · closes 2027-01-11  
 - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Postdoctoral Research Fellow (Jamali Lab) — Generative Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/681512/postdoctoral-research-fellow-jamali-lab-generative-biology-institute/)  
 - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Postdoctoral Research Fellow (Rehm Lab) — continuous evolution, Generative Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/681469/postdoctoral-research-fellow-rehm-lab-generative-biology-institute/) · rolling review · [lab](https://rehm.bio/)  
 - 🇪🇸 [Postdoctoral Position — Bioinformatics and Gene Regulation, CiMUS / Universidade de Santiago de Compostela, Santiago de Compostela](https://www.nature.com/naturecareers/job/12866452/postdoctoral-position-in-bioinformatics-and-gene-regulation/) · closes 2027-01-19  
-- 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Postdoctoral Research Fellow (Liu Lab) — Generative Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/681220/postdoctoral-research-fellow-liu-lab-generative-biology-institute/) · closes 2026-12-13  
 - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Postdoctoral Research Fellow (Pellock Lab) — Generative Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/681415/postdoctoral-research-fellow-pellock-lab-generative-biology-institute/) · closes 2026-12-28  
 - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Postdoctoral Research Fellow (Tian Lab) — Generative Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/681414/postdoctoral-research-fellow-tian-lab-generative-biology-institute/) · closes 2026-12-28  
 - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Postdoctoral Research Fellow (Zuercher Lab) — Generative Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/681394/postdoctoral-research-fellow-zuercher-lab-generative-biology-institute/) · closes 2026-12-26  
@@ -2322,8 +2322,8 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 <details>
 <summary>🌍 Europe</summary>
 
+- 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Laboratory Technician — Plant Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/681571/laboratory-technician-plant-biology-institute/) · closes 2027-01-11  
 - 🇬🇧 [Laboratory Technician — laboratory operations and support, Ellison Institute of Technology, Oxford](https://jobs.sciencecareers.org/job/681546/laboratory-technician/)  
-- 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Laboratory Technician — Plant Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/681234/laboratory-technician-plant-biology-institute/) · closes 2026-12-14  
 - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Mass Spectrometry Technician — Plant Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/681405/mass-spectrometry-technician-plant-biology-institute/) · closes 2026-12-27  
 
 - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Senior Laboratory Technician (Transformation) — Plant Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/681098/senior-laboratory-technician-transformation-plant-biology-institute/) · closes 2026-12-03  
@@ -2422,6 +2422,8 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 <details>
 <summary>🌍 Europe</summary>
 
+- 🇬🇧 [Supply Chain Management Functional Lead — Oracle Fusion SCM and Procurement, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/681574/scm-functional-lead-oracle/) · closes 2027-01-11  
+- 🇬🇧 [Finance Functional Lead — Oracle Fusion ERP, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/681573/finance-functional-lead-oracle/) · closes 2027-01-11  
 - 🇬🇧 [Business Analyst — project delivery, Ellison Institute of Technology, Oxford](https://jobs.sciencecareers.org/job/681562/business-analyst/)  
 - 🇨🇭 [Senior Lecturer (MER2) — Anatomy and Morphology, University of Lausanne and CHUV, Lausanne](https://jobs.sciencecareers.org/job/681517/senior-lecturer-mer2-100-percent-/) · closes 2027-01-06  
 - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Lecturer in Medical Science (Education Focused), University of St Andrews, St Andrews](https://www.nature.com/naturecareers/job/12866725/lecturer-in-medical-science-education-focused-/)  
