@@ -22,6 +22,8 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 <details>
 <summary>🌎 North America</summary>
 
+- 🇺🇸 [Faculty (all ranks, tenured or tenure-track) — basic and translational infectious disease research, Rutgers New Jersey Medical School, Newark, NJ](https://www.nature.com/naturecareers/job/12867737/tenure-and-tenure-track-faculty-all-ranks-basic-and-or-translational-infectious-disease-research/)  
+- 🇺🇸 [Assistant / Associate Professor of Medicine — Division of Population Sciences, Dana-Farber Cancer Institute, Boston, MA](https://www.nature.com/naturecareers/job/12867735/assistant-or-associate-professor/)  
 - 🇺🇸 [Assistant / Associate / Full Professor — Maple Science, University of Vermont, Burlington, VT](https://www.nature.com/naturecareers/job/12867698/assistant-associate-full-professor-maple-science/) · review begins 2027-01-04  
 - 🇺🇸 [Assistant / Associate Professor (tenure-track) — Molecular and Cellular Pharmacology, University of Miami Miller School of Medicine, Miami, FL](https://www.nature.com/naturecareers/job/12867659/assistant-associate-professor-tenure-track/) · closes 2027-01-30  
 - 🇺🇸 [Assistant Professor — Bioinformatics and Computational Biology, University of Maryland, Baltimore County, Catonsville, MD](https://jobs.sciencecareers.org/job/681559/assistant-professor-in-bioinformatics-and-computational-biology/)  
@@ -738,6 +740,8 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 <details>
 <summary>🌍 Europe</summary>
 
+- 🇫🇮 [FIMM–EMBL Group Leaders (1–3 positions) — molecular medicine and AI/data science for health, University of Helsinki, Helsinki](https://www.nature.com/naturecareers/job/12867722/fimm-embl-group-leaders-in-molecular-medicine-and-ai-data-science-for-health/)  
+- 🇫🇷 [Team Leaders — Institute for Integrative Biology of the Cell (I2BC), Gif-sur-Yvette](https://www.nature.com/naturecareers/job/12867606/team-leader-in-integrative-biology-of-the-cell/)  
 - 🇩🇪 [Independent Junior Group Leaders (multiple openings, Assistant Professor level) — Therapeutic Bioengineering, Max Delbrück Center Bioengineering Innovation Center, Berlin](https://www.mdc-berlin.de/career/jobs/group-leader-positions-therapeutic-bioengineering-mfd-0) · focus areas include molecular design and engineering, cellular and immunological programming and engineering, or AI-driven biological engineering · closes 2027-01-04 · start ~2027-07-01 · inquire: [faculty-recruitment@mdc-berlin.de](mailto:faculty-recruitment@mdc-berlin.de) · [Nature Careers ad](https://www.nature.com/naturecareers/job/12867087/group-leader-positions-in-therapeutic-engineering/)  
 - 🇩🇪 [Junior Research Group Leader — Center for Plant Molecular Biology, University of Tübingen, Tübingen](https://www.nature.com/naturecareers/job/12867612/junior-research-group-leader/)  
 - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Senior Group Leader, Industry — plant biotechnology, Plant Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://www.nature.com/naturecareers/job/12867564/senior-group-leader-industry-plant-biology-institute-/)  
