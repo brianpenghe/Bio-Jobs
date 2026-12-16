@@ -22,7 +22,11 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 <details>
 <summary>🌎 North America</summary>
 
-- 🇺🇸 [Faculty (all ranks, tenured or tenure-track) — basic and translational infectious disease research, Rutgers New Jersey Medical School, Newark, NJ](https://www.nature.com/naturecareers/job/12867737/tenure-and-tenure-track-faculty-all-ranks-basic-and-or-translational-infectious-disease-research/)  
+- 🇺🇸 [Assistant Professor (tenure-track) — Systems Biology, Wayne State University, Detroit, MI](https://jobs.sciencecareers.org/job/681593/tenure-track-assistant-professor-faculty-position-in-biological-sciences/) · priority date 2027-01-04  
+- 🇺🇸 [Tenure-track Faculty — Cancer Biology, Department of Biomedical Sciences, Cooper Medical School of Rowan University, Camden, NJ](https://www.nature.com/naturecareers/job/12867769/open-rank-tenure-track-faculty-cancer-biology-department-of-biomedical-sciences-cmsru-/) · review begins 2027-01-01  
+- 🇺🇸 [Assistant Professor (tenure-track) — Biological Sciences, UNC Charlotte, Charlotte, NC](https://jobs.sciencecareers.org/job/681585/assistant-professor/) · review begins 2027-01-15  
+- 🇺🇸 [Faculty (all ranks, tenured or tenure-track) — basic and translational infectious disease research, Public Health Research Institute and Center for Emerging Pathogens, Rutgers New Jersey Medical School, Newark, NJ](https://jobs.rutgers.edu/postings/139541)  
+- 🇺🇸 [Assistant Professor — Vegetable Crop Production, UC Davis, Davis, CA](https://recruit.ucdavis.edu/JPF07978)  
 - 🇺🇸 [Assistant / Associate Professor of Medicine — Division of Population Sciences, Dana-Farber Cancer Institute, Boston, MA](https://www.nature.com/naturecareers/job/12867735/assistant-or-associate-professor/)  
 - 🇺🇸 [Assistant / Associate / Full Professor — Maple Science, University of Vermont, Burlington, VT](https://www.nature.com/naturecareers/job/12867698/assistant-associate-full-professor-maple-science/) · review begins 2027-01-04  
 - 🇺🇸 [Assistant / Associate Professor (tenure-track) — Molecular and Cellular Pharmacology, University of Miami Miller School of Medicine, Miami, FL](https://www.nature.com/naturecareers/job/12867659/assistant-associate-professor-tenure-track/) · closes 2027-01-30  
@@ -740,6 +744,8 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 <details>
 <summary>🌍 Europe</summary>
 
+- 🇩🇪 [Junior Research Group Leader — human microbiome and the pathophysiology of psychiatric conditions, Leibniz-HKI, Jena](https://www.nature.com/naturecareers/job/12867765/junior-research-group-leader-pathophysiology-of-psychiatric-conditions-m-f-div-/) · closes 2027-01-31  
+- 🇨🇭 [Full Professor — Clinical Microbiology, University of Bern, Bern](https://www.recruiting.medizin.unibe.ch/position/14352397) · closes 2027-01-31  
 - 🇫🇮 [FIMM–EMBL Group Leaders (1–3 positions) — molecular medicine and AI/data science for health, University of Helsinki, Helsinki](https://www.nature.com/naturecareers/job/12867722/fimm-embl-group-leaders-in-molecular-medicine-and-ai-data-science-for-health/)  
 - 🇫🇷 [Team Leaders — Institute for Integrative Biology of the Cell (I2BC), Gif-sur-Yvette](https://www.nature.com/naturecareers/job/12867606/team-leader-in-integrative-biology-of-the-cell/)  
 - 🇩🇪 [Independent Junior Group Leaders (multiple openings, Assistant Professor level) — Therapeutic Bioengineering, Max Delbrück Center Bioengineering Innovation Center, Berlin](https://www.mdc-berlin.de/career/jobs/group-leader-positions-therapeutic-bioengineering-mfd-0) · focus areas include molecular design and engineering, cellular and immunological programming and engineering, or AI-driven biological engineering · closes 2027-01-04 · start ~2027-07-01 · inquire: [faculty-recruitment@mdc-berlin.de](mailto:faculty-recruitment@mdc-berlin.de) · [Nature Careers ad](https://www.nature.com/naturecareers/job/12867087/group-leader-positions-in-therapeutic-engineering/)  
@@ -884,6 +890,8 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 <details>
 <summary>🌏 Asia & Oceania</summary>
 
+- 🇹🇼 [Assistant Professor or higher — Graduate Institute of Biotechnology, National Chung Hsing University, Taichung](https://jobs.sciencecareers.org/job/681577/assistant-professor/) · apply before 2027-01-18  
+- 🇯🇵 [Assistant Professor (PI) — interdisciplinary research including life sciences, Frontier Research Institute for Interdisciplinary Sciences, Tohoku University, Sendai](https://recruit2027.fris.tohoku.ac.jp/) · closes 2027-02-01 at noon JST  
 - 🇹🇼 [Faculty — Institute of Biochemical Sciences, National Taiwan University, Taipei](https://jobs.sciencecareers.org/job/681474/institute-of-biochemical-sciences-national-taiwan-university-faculty-position-announcement/) · closes 2027-01-19  
 - 🇨🇳 [Faculty — International Center for Aging and Cancer, Hainan Medical University, Haikou, Hainan](https://www.nature.com/naturecareers/job/12867459/faculty-positions-in-international-center-for-aging-and-cancer-/)  
 - 🇨🇳 [Faculty (Assistant / Associate / Full Professor) — Biomedical Sciences / Biomedical Informatics / Intelligent Healthcare, Zhejiang University–University of Edinburgh Institute (ZJE), Haining, Zhejiang](https://www.nature.com/naturecareers/job/12867313/faculty-positions-in-biomedical-sciences-biomedical-informatics-intelligent-healthcare/) · closes 2027-12-03  
