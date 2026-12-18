@@ -22,6 +22,8 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 <details>
 <summary>🌎 North America</summary>
 
+- 🇺🇸 [Assistant / Associate Professor of Medicine — Division of Population Sciences, Dana-Farber Cancer Institute, Boston, MA](https://www.nature.com/naturecareers/job/12867873/assistant-or-associate-professor/)  
+- 🇺🇸 [Chair (Associate / Full Professor) — Department of Veterinary Medicine and Surgery, University of Missouri, Columbia, MO](https://jobs.sciencecareers.org/job/681615/chair-department-of-veterinary-medicine-and-surgery-associate-or-full-professor-/) · closes 2027-01-14  
 - 🇺🇸 [Assistant Professor (tenure-track) — Biomedical Sciences and Mechanisms of Human Disease, Bryant University, Smithfield, RI](https://jobs.sciencecareers.org/job/681620/assistant-professor-faculty-position-in-biomedical-sciences-and-mechanisms-of-human-disease-/) · apply before 2027-01-08 for priority  
 - 🇺🇸 [Tenure-track Faculty (open rank) — Oncology, McArdle Laboratory for Cancer Research, University of Wisconsin–Madison, Madison, WI](https://jobs.wisc.edu/jobs/tenure-track-faculty-oncology-madison-wisconsin-united-states-3c78e277-44db-4ba8-a292-45f0394e7216) · priority date 2027-01-10  
 - 🇺🇸 [Assistant / Associate / Full Professor (tenure-track) — Biomedical Informatics (computational medicine, AI/ML, clinical informatics), College of Medicine – Phoenix, University of Arizona, Phoenix, AZ](https://arizona.csod.com/ux/ats/careersite/4/home/requisition/26296?c=arizona) · [Nature Careers ad](https://www.nature.com/naturecareers/job/12867696/assistant-associate-or-full-professor-biomedical-informatics-tt-md-phd-md-phd-phoenix-/)  
@@ -33,7 +35,6 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 - 🇺🇸 [Assistant Professor (tenure-track) — Biological Sciences, UNC Charlotte, Charlotte, NC](https://jobs.sciencecareers.org/job/681585/assistant-professor/) · review begins 2027-01-15  
 - 🇺🇸 [Faculty (all ranks, tenured or tenure-track) — basic and translational infectious disease research, Public Health Research Institute and Center for Emerging Pathogens, Rutgers New Jersey Medical School, Newark, NJ](https://jobs.rutgers.edu/postings/139541)  
 - 🇺🇸 [Assistant Professor — Vegetable Crop Production, UC Davis, Davis, CA](https://recruit.ucdavis.edu/JPF07978)  
-- 🇺🇸 [Assistant / Associate Professor of Medicine — Division of Population Sciences, Dana-Farber Cancer Institute, Boston, MA](https://www.nature.com/naturecareers/job/12867735/assistant-or-associate-professor/)  
 - 🇺🇸 [Assistant / Associate / Full Professor — Maple Science, University of Vermont, Burlington, VT](https://www.nature.com/naturecareers/job/12867698/assistant-associate-full-professor-maple-science/) · review begins 2027-01-04  
 - 🇺🇸 [Assistant / Associate Professor (tenure-track) — Molecular and Cellular Pharmacology, University of Miami Miller School of Medicine, Miami, FL](https://www.nature.com/naturecareers/job/12867659/assistant-associate-professor-tenure-track/) · closes 2027-01-30  
 - 🇺🇸 [Assistant Professor — Bioinformatics and Computational Biology, University of Maryland, Baltimore County, Catonsville, MD](https://jobs.sciencecareers.org/job/681559/assistant-professor-in-bioinformatics-and-computational-biology/)  
@@ -895,6 +896,7 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 <details>
 <summary>🌏 Asia & Oceania</summary>
 
+- 🇨🇳 [Global Scientist Interdisciplinary Forum — Autumn 2026, Schools of Medicine and Public Health and Emergency Management, Southern University of Science and Technology (SUSTech), Shenzhen](https://www.nature.com/naturecareers/job/12867854/global-scientist-interdisciplinary-forum-autumn-2026/)  
 - 🇹🇼 [Assistant Professor or higher — Graduate Institute of Biotechnology, National Chung Hsing University, Taichung](https://jobs.sciencecareers.org/job/681577/assistant-professor/) · apply before 2027-01-18  
 - 🇯🇵 [Assistant Professor (PI) — interdisciplinary research including life sciences, Frontier Research Institute for Interdisciplinary Sciences, Tohoku University, Sendai](https://recruit2027.fris.tohoku.ac.jp/) · closes 2027-02-01 at noon JST  
 - 🇹🇼 [Faculty — Institute of Biochemical Sciences, National Taiwan University, Taipei](https://jobs.sciencecareers.org/job/681474/institute-of-biochemical-sciences-national-taiwan-university-faculty-position-announcement/) · closes 2027-01-19  
@@ -936,7 +938,6 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 - 🇭🇰 [Assistant Professor(s) — neuroscience (Gerald Choa Neuroscience Institute), Chinese University of Hong Kong, Hong Kong](https://www.nature.com/naturecareers/job/12864534/assistant-professor-s-/)  
 - 🇮🇳 [Faculty — School of Biosciences, Chanakya University, India](https://www.nature.com/naturecareers/job/12864539/faculty-position-at-chanakya-university-school-of-biosciences/)  
 - 🇨🇳 [2027 Overseas Outstanding Young Scholars — Dalian University of Technology (DUT), Dalian](https://www.nature.com/naturecareers/job/12862774/2027-overseas-outstanding-young-scholars-dut-invites-talents-from-around-the-world/)  
-- 🇨🇳 [Global Scientist Interdisciplinary Forum — Autumn 2026, Southern University of Science and Technology (SUSTech), Shenzhen](https://www.nature.com/naturecareers/job/12864407/global-scientist-interdisciplinary-forum-autumn-2026-/)  
 - 🇹🇼 [Open-rank tenure-track Faculty — Institute of Molecular Biology, Academia Sinica, Taipei](https://jobs.sciencecareers.org/job/679994/open-rank-tenure-track-faculty-position/)  
 - 🇯🇵 [Tenure-track Faculty — Physician-Scientists, Tohoku University, Sendai](https://www.nature.com/naturecareers/job/12862902/tenure-track-faculty-positions-for-physician-scientists/)  
 - 🇨🇳 [Distinguished Professors / Young Faculty / Postdoctoral Researchers — School of Life Sciences, Zhengzhou University, Zhengzhou](https://www.nature.com/naturecareers/job/12862946/distinguished-professors-young-faculty-postdoctoral-researchers/)  
@@ -1757,6 +1758,8 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 <details>
 <summary>🌍 Europe</summary>
 
+- 🇬🇧 [Research Infrastructure Specialist — Plant Biology Institute, Ellison Institute of Technology, Oxford](https://jobs.sciencecareers.org/job/681625/research-infrastructure-specialist-plant-biology-institute/) · closes 2027-01-15  
+- 🇬🇧 [Synthetic Biologist — Yield and Photosynthesis, Plant Biology Institute, Ellison Institute of Technology, Oxford](https://jobs.sciencecareers.org/job/681623/synthetic-biologist-yield-and-photosynthesis-plant-biology-institute/) · closes 2027-01-15  
 - 🇬🇧 [Physiologist — Yield and Photosynthesis, Plant Biology Institute, Ellison Institute of Technology, Oxford](https://jobs.sciencecareers.org/job/681606/physiologist-yield-and-photosynthesis-plant-biology-institute/) · closes 2027-01-14  
 - 🇬🇧 [Scientist / Senior Scientist — Plant Cellular Engineering, Metabolic and Synthetic Biology, Plant Biology Institute, Ellison Institute of Technology, Oxford](https://jobs.sciencecareers.org/job/681605/scientist-plant-cellular-engineering-metabolic-and-synthetic-biology-pbi/) · closes 2027-01-14  
 - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Scientist — Image-Based Screening, Plant Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/681575/scientist-image-based-screening-plant-biology-institute/) · closes 2027-01-11  
@@ -1917,6 +1920,7 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 <details>
 <summary>🌎 North America</summary>
 
+- 🇺🇸 [Postdoctoral Research Associates — Center on the Biology of Aging, Brown University, Providence, RI](https://apply.interfolio.com/199004) · closes 2027-01-15  
 - 🇺🇸 [Postdoctoral Fellow — Spatial Biology (ML/AI for spatial multi-omics in cancer & neurodegeneration; Yuan Lab), Icahn School of Medicine at Mount Sinai, New York, NY](https://www.nature.com/naturecareers/job/12867656/postdoctoral-fellow-in-spatial-biology/)  
 - 🇺🇸 [Postdoctoral Fellow — cancer research, UC Irvine, Irvine, CA](https://jobs.sciencecareers.org/job/681532/postdoctoral-fellow/)  
 - 🇺🇸 [Computational Biologist / Postdoctoral Fellow — single-molecule epigenomics & 3D genome biology, NYU Langone Health, New York, NY](https://jobs.sciencecareers.org/job/681219/computational-biologist-postdoctoral-fellow-single-molecule-epigenomics-and-3d-genome-biology/) · closes 2027-01-11  
@@ -2135,6 +2139,8 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 <details>
 <summary>🌍 Europe</summary>
 
+- 🇩🇪 [Postdoc (full-time) or PhD (75%) — Systems Biology and Biomedical Data Sciences, University of Konstanz, Konstanz](https://stellen.uni-konstanz.de/en/jobposting/c034c8d97fb81fa4db54ce03a0a7a4ba8f79a72a0/apply)  
+- 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Postdoctoral Research Fellow (van Bijsterveldt Lab) — Generative Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/681622/postdoctoral-research-fellow-van-bijsterveldt-lab-generative-biology-institute/) · closes 2027-01-15  
 - 🇬🇧 [Postdoctoral Research Fellow — Generative Biology Institute, Ellison Institute of Technology, Oxford](https://jobs.sciencecareers.org/job/681602/postdoctoral-research-fellow-generative-biology-institute/) · closes 2027-01-14  
 - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Postdoctoral Research Fellow (Liu Lab) — Generative Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/681572/postdoctoral-research-fellow-liu-lab-generative-biology-institute/) · closes 2027-01-11  
 - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Postdoctoral Research Fellow (Jamali Lab) — Generative Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/681512/postdoctoral-research-fellow-jamali-lab-generative-biology-institute/)  
@@ -2143,7 +2149,6 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Postdoctoral Research Fellow (Pellock Lab) — Generative Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/681415/postdoctoral-research-fellow-pellock-lab-generative-biology-institute/) · closes 2026-12-28  
 - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Postdoctoral Research Fellow (Tian Lab) — Generative Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/681414/postdoctoral-research-fellow-tian-lab-generative-biology-institute/) · closes 2026-12-28  
 - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Postdoctoral Research Fellow (Zuercher Lab) — Generative Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/681394/postdoctoral-research-fellow-zuercher-lab-generative-biology-institute/) · closes 2026-12-26  
-- 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Postdoctoral Research Fellow (van Bijsterveldt Lab) — Generative Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/681259/postdoctoral-research-fellow-van-bijsterveldt-lab-generative-biology-institute/) · closes 2026-12-17  
 - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Postdoctoral Scientist — Structural Studies (Dr Suyang Zhang), MRC Laboratory of Molecular Biology, Cambridge](https://jobs.sciencecareers.org/job/681180/postdoctoral-scientist-structural-studies-dr-suyang-zhang-lmb-3065/) · closes 2026-12-08  
 - 🇩🇰 [DIAS Fellow — Reproductive Rheumatology, University of Southern Denmark, Odense](https://www.nature.com/naturecareers/job/12867374/dias-fellow-in-reproductive-rheumatology/) · closes 2027-01-31  
 
@@ -2386,6 +2391,7 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 <details>
 <summary>🌎 North America</summary>
 
+- 🇺🇸 [Visiting Assistant Professor (two years) — Genetics and Molecular Biology, Swarthmore College, Swarthmore, PA](https://jobs.sciencecareers.org/job/681639/visiting-assistant-professor-in-genetics-molecular-biology/) · priority date 2027-01-29  
 - 🇺🇸 [Assistant Teaching Professor — General Biology, Arizona State University, Tempe, AZ](https://jobs.sciencecareers.org/job/681136/assistant-teaching-professor-general-biology/) · closes 2026-12-06  
 - 🇺🇸 [Assistant / Associate Professor of Practice — Biochemistry (career-track), University of Arizona, Tucson, AZ](https://jobs.sciencecareers.org/job/681184/assistant-or-associate-professor-of-practice-biochemistry-career-track-appointment-/) · closes 2026-12-10  
 - 🇺🇸 [Assistant / Associate Professor of Practice — Biological Sciences, Purdue University Indianapolis, Indianapolis, IN](https://jobs.sciencecareers.org/job/681318/assistant-or-associate-professor-of-practice-purdue-indianapolis-biological-sciences/) · closes 2026-12-19  
