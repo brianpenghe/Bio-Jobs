@@ -22,6 +22,8 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 <details>
 <summary>🌎 North America</summary>
 
+- 🇺🇸 [Assistant / Associate Professor — Geroscience and Healthy Brain Aging, Biochemistry and Physiology, University of Oklahoma Harold Hamm Health Campus, Oklahoma City, OK](https://apply.interfolio.com/195197)  
+- 🇺🇸 [Open-rank Faculty — Big Data, AI and Bioinformatics, Biological Sciences, Florida International University, Miami, FL (#538704)](https://jobs.sciencecareers.org/job/681637/tenure-track-open-rank-faculty-position-in-big-data-ai-bioinformatics/) · review begins 2027-01-18  
 - 🇺🇸 [Assistant / Associate Professor of Medicine — Division of Population Sciences, Dana-Farber Cancer Institute, Boston, MA](https://www.nature.com/naturecareers/job/12867873/assistant-or-associate-professor/)  
 - 🇺🇸 [Chair (Associate / Full Professor) — Department of Veterinary Medicine and Surgery, University of Missouri, Columbia, MO](https://jobs.sciencecareers.org/job/681615/chair-department-of-veterinary-medicine-and-surgery-associate-or-full-professor-/) · closes 2027-01-14  
 - 🇺🇸 [Assistant Professor (tenure-track) — Biomedical Sciences and Mechanisms of Human Disease, Bryant University, Smithfield, RI](https://jobs.sciencecareers.org/job/681620/assistant-professor-faculty-position-in-biomedical-sciences-and-mechanisms-of-human-disease-/) · apply before 2027-01-08 for priority  
@@ -749,6 +751,7 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 <details>
 <summary>🌍 Europe</summary>
 
+- 🇬🇧 [(Senior) Group Leader — Advanced Genome Technologies and Plant Transformation, Plant Biology Institute, Ellison Institute of Technology, Oxford](https://jobs.sciencecareers.org/job/681645/-senior-group-leader-advanced-genome-technologies-plant-biology-institute/) · closes 2027-01-16  
 - 🇨🇿 [Junior Group Leader — mechanisms of major lifestyle diseases, Institute of Physiology, Czech Academy of Sciences, Prague](https://www.fgu.cas.cz/jobs/junior-research-group-leader) · closes 2027-01-31  
 - 🇬🇧 [Senior Group Leader / Group Leader — nitrogen fixation, Plant Biology Institute, Ellison Institute of Technology, Oxford](https://jobs.sciencecareers.org/job/681603/-senior-group-leader-nitrogen-fixation-plant-biology-institute/) · closes 2027-01-14  
 - 🇩🇪 [Junior Research Group Leader — human microbiome and the pathophysiology of psychiatric conditions, Leibniz-HKI, Jena](https://www.nature.com/naturecareers/job/12867765/junior-research-group-leader-pathophysiology-of-psychiatric-conditions-m-f-div-/) · closes 2027-01-31  
@@ -779,7 +782,6 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 - 🇵🇱 [Group Leader / Principal Investigator, International Institute of Molecular and Cell Biology (IIMCB), Warsaw](https://www.nature.com/naturecareers/job/12866756/-group-leader-principal-investigator-position/) · closes 2026-12-31  
 - 🇱🇹 [Group Leader — Genome Editing and Cellular Immunotherapy, Vilnius University Life Sciences Center, Vilnius](https://www.nature.com/naturecareers/job/12866568/group-leader-genome-editing-and-cellular-immunotherapy/) · closes 2027-01-27  
 
-- 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [(Senior) Group Leader — advanced genome technologies and plant transformation, Plant Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/681096/-senior-group-leader-advanced-genome-technologies-plant-biology-institute/) · closes 2026-12-03  
 - 🇧🇪 [Assistant / Associate Professor (Chargé de Cours, ×2) — Molecular Biology (Immunology / Microbiology / Host–Microorganism Interactions; Developmental Biology), Université libre de Bruxelles (ULB), Gosselies / Charleroi](https://www.nature.com/naturecareers/job/12866344/two-full-time-faculty-positions-in-molecular-biology-at-universite-libre-de-bruxelles-belgium/) · closes 2027-01-02  
 - 🇨🇭 [Professor — Pharmacoepidemiology and Public Health, Institute of Pharmaceutical Sciences, ETH Zurich, Zurich](https://www.nature.com/naturecareers/job/12866311/professor-of-pharmacoepidemiology-and-public-health/) · closes 2027-01-31  
 - 🇸🇪 [Assistant Professor (SciLifeLab Fellow) — experimental protein biochemistry, SciLifeLab / Uppsala University, Uppsala](https://www.nature.com/naturecareers/job/12866310/assistant-professor-in-biochemistry-with-specialisation-in-experimental-protein-biochemistry-/) · closes 2026-12-10 · [Science Careers ad](https://jobs.sciencecareers.org/job/681065/assistant-professor-in-biochemistry-experimental-protein-biochemistry-scilifelab-fellow-/)  
@@ -1758,6 +1760,7 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 <details>
 <summary>🌍 Europe</summary>
 
+- 🇬🇧 [Senior Software Engineer — Scientific Computing (SciComp), Ellison Institute of Technology, Oxford](https://jobs.sciencecareers.org/job/681646/senior-software-engineer/) · closes 2027-01-16  
 - 🇬🇧 [Research Infrastructure Specialist — Plant Biology Institute, Ellison Institute of Technology, Oxford](https://jobs.sciencecareers.org/job/681625/research-infrastructure-specialist-plant-biology-institute/) · closes 2027-01-15  
 - 🇬🇧 [Synthetic Biologist — Yield and Photosynthesis, Plant Biology Institute, Ellison Institute of Technology, Oxford](https://jobs.sciencecareers.org/job/681623/synthetic-biologist-yield-and-photosynthesis-plant-biology-institute/) · closes 2027-01-15  
 - 🇬🇧 [Physiologist — Yield and Photosynthesis, Plant Biology Institute, Ellison Institute of Technology, Oxford](https://jobs.sciencecareers.org/job/681606/physiologist-yield-and-photosynthesis-plant-biology-institute/) · closes 2027-01-14  
@@ -1793,7 +1796,6 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Bioinformatics Engineer — Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/680396/bioinformatics-engineer/)  
 - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Scientist — Photosynthesis Assay Development, Plant Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/680402/scientist-photosynthesis-assay-development-plant-biology-institute/)  
 - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Controlled Environment Lead — Plant Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/680543/controlled-environment-lead-plant-biology-institute/)  
-- 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Senior Software Engineer — Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/680259/senior-software-engineer/)  
 - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Team Coordinator (12-month fixed term) — Generative Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/680260/team-coordinator-12-month-fixed-term-contract/)  
 - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Team Coordinator — Generative Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/680170/team-coordinator-generative-biology-institute/)  
 - 🇩🇪 [Research IT Specialist — Max Planck Institute of Psychiatry, Munich](https://jobs.sciencecareers.org/job/679980/research-it-specialist-m-f-d-/)  
@@ -1920,6 +1922,7 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 <details>
 <summary>🌎 North America</summary>
 
+- 🇺🇸 [Postdoctoral Fellows — multi-omics and computational biology of stem cell differentiation and cancer, Khavari Lab, Stanford University, Palo Alto, CA](https://jobs.sciencecareers.org/job/681636/postdoctoral-fellow/)  
 - 🇺🇸 [Postdoctoral Research Associates — Center on the Biology of Aging, Brown University, Providence, RI](https://apply.interfolio.com/199004) · closes 2027-01-15  
 - 🇺🇸 [Postdoctoral Fellow — Spatial Biology (ML/AI for spatial multi-omics in cancer & neurodegeneration; Yuan Lab), Icahn School of Medicine at Mount Sinai, New York, NY](https://www.nature.com/naturecareers/job/12867656/postdoctoral-fellow-in-spatial-biology/)  
 - 🇺🇸 [Postdoctoral Fellow — cancer research, UC Irvine, Irvine, CA](https://jobs.sciencecareers.org/job/681532/postdoctoral-fellow/)  
