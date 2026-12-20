@@ -22,6 +22,7 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 <details>
 <summary>🌎 North America</summary>
 
+- 🇺🇸 [Tenured Professor and Director — Center for Bioinformatics and Quantitative Biology, University of Illinois Chicago, Chicago, IL (#1043998)](https://uic.csod.com/ux/ats/careersite/1/home/requisition/21553?c=uic) · apply by 2027-01-15  
 - 🇺🇸 [Assistant / Associate Professor — Geroscience and Healthy Brain Aging, Biochemistry and Physiology, University of Oklahoma Harold Hamm Health Campus, Oklahoma City, OK](https://apply.interfolio.com/195197)  
 - 🇺🇸 [Open-rank Faculty — Big Data, AI and Bioinformatics, Biological Sciences, Florida International University, Miami, FL (#538704)](https://jobs.sciencecareers.org/job/681637/tenure-track-open-rank-faculty-position-in-big-data-ai-bioinformatics/) · review begins 2027-01-18  
 - 🇺🇸 [Assistant / Associate Professor of Medicine — Division of Population Sciences, Dana-Farber Cancer Institute, Boston, MA](https://www.nature.com/naturecareers/job/12867873/assistant-or-associate-professor/)  
@@ -1041,6 +1042,7 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 <details>
 <summary>🌎 North America</summary>
 
+- 🇺🇸 [Staff Scientist 1 — Cryo-Electron Microscopy Core Manager, NIEHS/NIH, Research Triangle Park, NC (NR163)](https://jobs.sciencecareers.org/job/681649/staff-scientist-1-genomic-integrity-and-structural-biology-laboratory-gisbl-/) · review begins 2027-01-15 · inquire: [paul.wade@nih.gov](mailto:paul.wade@nih.gov)  
 - 🇵🇦 [Research Biologist (GS-0401-13) — Smithsonian Tropical Research Institute, Panama City, Panama](https://www.nature.com/naturecareers/job/12867699/research-biologist-gs-0401-13-/) · closes 2027-02-10  
 - 🇺🇸 [Staff Research Associate III — Women’s Cancer Immunotherapy Research, UCLA, Los Angeles, CA](https://jobs.sciencecareers.org/job/681564/staff-research-associate-iii-women-s-cancer-immunotherapy-research/)  
 - 🇺🇸 [Staff Research Associate II — Women’s Cancer Immunotherapy Research, UCLA, Los Angeles, CA](https://jobs.sciencecareers.org/job/681563/staff-research-associate-ii-women-s-cancer-immunotherapy-research/)  
@@ -1760,6 +1762,7 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 <details>
 <summary>🌍 Europe</summary>
 
+- 🇬🇧 [(Senior) Bioinformatician — Regulatory Genomics, Plant Biology Institute, Ellison Institute of Technology, Oxford](https://jobs.sciencecareers.org/job/681666/-senior-bioinformatician-regulatory-genomics/) · closes 2027-01-17  
 - 🇬🇧 [Senior Software Engineer — Scientific Computing (SciComp), Ellison Institute of Technology, Oxford](https://jobs.sciencecareers.org/job/681646/senior-software-engineer/) · closes 2027-01-16  
 - 🇬🇧 [Research Infrastructure Specialist — Plant Biology Institute, Ellison Institute of Technology, Oxford](https://jobs.sciencecareers.org/job/681625/research-infrastructure-specialist-plant-biology-institute/) · closes 2027-01-15  
 - 🇬🇧 [Synthetic Biologist — Yield and Photosynthesis, Plant Biology Institute, Ellison Institute of Technology, Oxford](https://jobs.sciencecareers.org/job/681623/synthetic-biologist-yield-and-photosynthesis-plant-biology-institute/) · closes 2027-01-15  
@@ -1922,6 +1925,8 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 <details>
 <summary>🌎 North America</summary>
 
+- 🇺🇸 [Cell Science Fellow (three years) — multicellular behavior and computational modeling, Allen Institute, Seattle, WA](https://alleninstitute.org/cell-science/fellowship) · opens 2027-01-01 · closes 2027-02-28  
+- 🇺🇸 [Postdoctoral Research Associate — epigenetics / metabolic disease and pregnancy (Choudhury Lab), Texas A&M University College of Pharmacy, College Station, TX](https://jobs.sciencecareers.org/job/681658/postdoctoral-research-associate-/) · inquire: [drmc@tamu.edu](mailto:drmc@tamu.edu)  
 - 🇺🇸 [Postdoctoral Fellows — multi-omics and computational biology of stem cell differentiation and cancer, Khavari Lab, Stanford University, Palo Alto, CA](https://jobs.sciencecareers.org/job/681636/postdoctoral-fellow/)  
 - 🇺🇸 [Postdoctoral Research Associates — Center on the Biology of Aging, Brown University, Providence, RI](https://apply.interfolio.com/199004) · closes 2027-01-15  
 - 🇺🇸 [Postdoctoral Fellow — Spatial Biology (ML/AI for spatial multi-omics in cancer & neurodegeneration; Yuan Lab), Icahn School of Medicine at Mount Sinai, New York, NY](https://www.nature.com/naturecareers/job/12867656/postdoctoral-fellow-in-spatial-biology/)  
@@ -1952,7 +1957,6 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 - 🇺🇸 [Jane Coffin Childs Memorial Fund Postdoctoral Fellowship — fundamental biomedical research, US and eligible overseas host laboratories](https://www.jccfund.org/eligibilty-criteria/) · deadline 2027-02-01, 3 pm ET · 3-year fellowship · no more than 12 months of postdoc research; PhD within 24 months or MD within 3 years of deadline (see dual-degree exceptions); PhD candidates may apply if degree completed before start · any nationality; non-US citizens must use a US sponsoring institution · [application](https://www.jccfund.org/eligibilty-criteria/important-dates-and-documents/)  
 - 🇺🇸 [L’Oréal USA For Women in Science — postdoctoral research awards, US academic/research institutions](https://aaas.secure-platform.com/lorealfwis/) · deadline 2027-02-12, 5 pm ET · five $75,000 awards · women postdocs who are US citizens/permanent residents; PhD conferred and postdoc started by 2027-01-31; maintain postdoc status and conduct research in the US; outreach commitment required; faculty ineligible  
 - 🇺🇸 [Embark — Gladstone Institutes Presidential Postdoctoral Program, San Francisco, CA](https://gladstone.org/embark) · rolling basis · $10,000/yr supplement · inquire: [academic.affairs@gladstone.ucsf.edu](mailto:academic.affairs@gladstone.ucsf.edu) · incoming MD/PhD (or equivalent) postdoctoral candidates recruited by Gladstone; establish mutual interest with an investigator before applying; current Gladstone postdocs ineligible; US citizenship/permanent residency encouraged, not stated as mandatory  
-- 🇺🇸 [Postdoctoral Research Associate — epigenetics / metabolic disease and pregnancy (Choudhury Lab), Texas A&M University College of Pharmacy, College Station, TX](https://jobs.sciencecareers.org/job/681028/postdoctoral-research-associate-/) · inquire: [drmc@tamu.edu](mailto:drmc@tamu.edu)  
 - 🇺🇸 [Arnold and Mabel Beckman Foundation Postdoctoral Research Fellowship — Ophthalmology (genome editing / molecular biology), University of California, Irvine, Irvine, CA](https://jobs.sciencecareers.org/job/680992/arnold-and-mabel-beckman-foundation-postdoctoral-research-fellowship/) · closes 2027-01-26  
 - 🇺🇸 [Postdoctoral Fellow — cancer progression and novel therapeutics (Wenliang Li Lab), Houston Methodist Research Institute, Houston, TX](https://jobs.sciencecareers.org/job/681017/postdoc-fellow-research-assistant-or-research-associate/) · closes 2027-01-27  
 - 🇺🇸 [Postdoctoral Positions — neurodegenerative diseases and mitochondrial biology (Xin Qi Lab), Department of Physiology & Biophysics, Case Western Reserve University School of Medicine, Cleveland, OH](https://jobs.sciencecareers.org/job/680960/postdoctoral-positions-neurodegenerative-diseases-and-mitochondrial-biology/) · closes 2026-12-26 · inquire: [xxq38@case.edu](mailto:xxq38@case.edu) · [lab](https://www.xinqi-lab.com)  
