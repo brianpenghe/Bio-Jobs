@@ -1042,6 +1042,8 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 <details>
 <summary>🌎 North America</summary>
 
+- 🇺🇸 [Scientific Expert Writer — Drug Discovery, Tacit Labs, US (remote contract)](https://jobs.sciencecareers.org/job/681676/scientific-expert-writer-drug-discovery/) · closes 2027-01-17  
+- 🇺🇸 [Scientific Expert Writer — Clinical Development, Tacit Labs, US (remote contract)](https://jobs.sciencecareers.org/job/681675/scientific-expert-writer-clinical-development/) · closes 2027-01-17  
 - 🇺🇸 [Staff Scientist 1 — Cryo-Electron Microscopy Core Manager, NIEHS/NIH, Research Triangle Park, NC (NR163)](https://jobs.sciencecareers.org/job/681649/staff-scientist-1-genomic-integrity-and-structural-biology-laboratory-gisbl-/) · review begins 2027-01-15 · inquire: [paul.wade@nih.gov](mailto:paul.wade@nih.gov)  
 - 🇵🇦 [Research Biologist (GS-0401-13) — Smithsonian Tropical Research Institute, Panama City, Panama](https://www.nature.com/naturecareers/job/12867699/research-biologist-gs-0401-13-/) · closes 2027-02-10  
 - 🇺🇸 [Staff Research Associate III — Women’s Cancer Immunotherapy Research, UCLA, Los Angeles, CA](https://jobs.sciencecareers.org/job/681564/staff-research-associate-iii-women-s-cancer-immunotherapy-research/)  
@@ -1762,6 +1764,8 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 <details>
 <summary>🌍 Europe</summary>
 
+- 🇬🇧 [Scientific Project Manager — Generative Biology Institute, Ellison Institute of Technology, Oxford](https://jobs.sciencecareers.org/job/681680/scientific-project-manager-generative-biology-institute/) · closes 2027-01-18  
+- 🇬🇧 [Laboratory Systems Product Owner — laboratory informatics, Ellison Institute of Technology, Oxford](https://jobs.sciencecareers.org/job/681678/laboratory-systems-product-owner/) · closes 2027-01-18  
 - 🇬🇧 [(Senior) Bioinformatician — Regulatory Genomics, Plant Biology Institute, Ellison Institute of Technology, Oxford](https://jobs.sciencecareers.org/job/681666/-senior-bioinformatician-regulatory-genomics/) · closes 2027-01-17  
 - 🇬🇧 [Senior Software Engineer — Scientific Computing (SciComp), Ellison Institute of Technology, Oxford](https://jobs.sciencecareers.org/job/681646/senior-software-engineer/) · closes 2027-01-16  
 - 🇬🇧 [Research Infrastructure Specialist — Plant Biology Institute, Ellison Institute of Technology, Oxford](https://jobs.sciencecareers.org/job/681625/research-infrastructure-specialist-plant-biology-institute/) · closes 2027-01-15  
