@@ -22,6 +22,9 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 <details>
 <summary>🌎 North America</summary>
 
+- 🇺🇸 [Assistant Professor (tenure-track) — Bioengineering and Radiology, University of Washington, Seattle, WA](https://www.nature.com/naturecareers/job/12867987/assistant-professor-tenure-track-bioengineering-and-radiology/)  
+- 🇺🇸 [Physician-Scientist (open rank) — Cell and Immune Therapy, Cancer and Blood Diseases Institute, Cincinnati Children's, Cincinnati, OH (JR214185)](https://www.nature.com/naturecareers/job/12867977/oncology-cancer-and-blood-diseases-institute-cell-and-immune-therapy-physician-scientist-jr214185/)  
+- 🇺🇸 [Faculty (open rank) — Brain Tumor Research, Cancer and Blood Diseases Institute, Cincinnati Children's, Cincinnati, OH (JR225336)](https://www.nature.com/naturecareers/job/12867976/cancer-and-blood-diseases-institute-brain-tumor-research-faculty-jr225336/)  
 - 🇺🇸 [Tenured Professor and Director — Center for Bioinformatics and Quantitative Biology, University of Illinois Chicago, Chicago, IL (#1043998)](https://uic.csod.com/ux/ats/careersite/1/home/requisition/21553?c=uic) · apply by 2027-01-15  
 - 🇺🇸 [Assistant / Associate Professor — Geroscience and Healthy Brain Aging, Biochemistry and Physiology, University of Oklahoma Harold Hamm Health Campus, Oklahoma City, OK](https://apply.interfolio.com/195197)  
 - 🇺🇸 [Open-rank Faculty — Big Data, AI and Bioinformatics, Biological Sciences, Florida International University, Miami, FL (#538704)](https://jobs.sciencecareers.org/job/681637/tenure-track-open-rank-faculty-position-in-big-data-ai-bioinformatics/) · review begins 2027-01-18  
@@ -325,9 +328,7 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 - 🇺🇸 [Bioinformatics Professor — Brigham Young University, Provo, UT](https://www.nature.com/naturecareers/job/12864795/bioinformatics-professor/)  
 - 🇺🇸 [Faculty Search — Vanderbilt University School of Medicine, Nashville, TN](https://www.nature.com/naturecareers/job/12864804/faculty-search-vanderbilt-university/)  
 - 🇨🇦 [Scientist / Assistant Professor — Cancer Biology, BC Cancer Research Institute, Vancouver](https://www.nature.com/naturecareers/job/12864847/scientist-assistant-professor-cancer-biology/)  
-- 🇺🇸 [Faculty — Brain Tumor Research, Cancer and Blood Diseases Institute, Cincinnati Children's, Cincinnati, OH](https://www.nature.com/naturecareers/job/12864848/cancer-and-blood-diseases-institute-brain-tumor-research-faculty-jr225336/)  
 - 🇺🇸 [Assistant Professor — Physiology (Institute of Human Nutrition; tenure-track), Columbia University Irving Medical Center, New York, NY](https://www.nature.com/naturecareers/job/12864849/assistant-professor-of-physiology-in-the-institute-of-human-nutrition-tenure-track/)  
-- 🇺🇸 [Physician-Scientist — Cell & Immune Therapy, Cancer and Blood Diseases Institute, Cincinnati Children's, Cincinnati, OH](https://www.nature.com/naturecareers/job/12864855/oncology-cancer-and-blood-diseases-institute-cell-and-immune-therapy-physician-scientist-jr214185/)  
 - 🇺🇸 [Assistant Professor — Biology (Neuroscience), Winthrop University, Rock Hill, SC](https://jobs.sciencecareers.org/job/680186/assistant-professor-of-biology-neuroscience/)  
 - 🇺🇸 [Assistant Professor — Developmental Biology, University of North Carolina at Greensboro, Greensboro, NC](https://jobs.sciencecareers.org/job/680189/assistant-professor-position-in-developmental-biology/)  
 - 🇺🇸 [Tenure-Track Assistant Professor — Neuroimmunology, University of Houston, Houston, TX](https://jobs.sciencecareers.org/job/680190/tenure-track-assistant-professor-neuroimmunology/)  
@@ -752,6 +753,7 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 <details>
 <summary>🌍 Europe</summary>
 
+- 🇬🇧 [Reader / Senior Lecturer / Lecturer — Cognitive Neuroscience (MEG), University of Glasgow, Glasgow (#213315)](https://www.jobs.gla.ac.uk/job/reader-slash-senior-lecturer-slash-lecturer-research-and-teaching-track-6100393) · closes 2027-01-18  
 - 🇬🇧 [(Senior) Group Leader — Advanced Genome Technologies and Plant Transformation, Plant Biology Institute, Ellison Institute of Technology, Oxford](https://jobs.sciencecareers.org/job/681645/-senior-group-leader-advanced-genome-technologies-plant-biology-institute/) · closes 2027-01-16  
 - 🇨🇿 [Junior Group Leader — mechanisms of major lifestyle diseases, Institute of Physiology, Czech Academy of Sciences, Prague](https://www.fgu.cas.cz/jobs/junior-research-group-leader) · closes 2027-01-31  
 - 🇬🇧 [Senior Group Leader / Group Leader — nitrogen fixation, Plant Biology Institute, Ellison Institute of Technology, Oxford](https://jobs.sciencecareers.org/job/681603/-senior-group-leader-nitrogen-fixation-plant-biology-institute/) · closes 2027-01-14  
@@ -1764,6 +1766,7 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 <details>
 <summary>🌍 Europe</summary>
 
+- 🇬🇧 [Scientist — Enzymology, Plant Biology Institute, Ellison Institute of Technology, Oxford](https://jobs.sciencecareers.org/job/681681/scientist-enzymology-plant-biology-institute/) · closes 2027-01-19  
 - 🇬🇧 [Scientific Project Manager — Generative Biology Institute, Ellison Institute of Technology, Oxford](https://jobs.sciencecareers.org/job/681680/scientific-project-manager-generative-biology-institute/) · closes 2027-01-18  
 - 🇬🇧 [Laboratory Systems Product Owner — laboratory informatics, Ellison Institute of Technology, Oxford](https://jobs.sciencecareers.org/job/681678/laboratory-systems-product-owner/) · closes 2027-01-18  
 - 🇬🇧 [(Senior) Bioinformatician — Regulatory Genomics, Plant Biology Institute, Ellison Institute of Technology, Oxford](https://jobs.sciencecareers.org/job/681666/-senior-bioinformatician-regulatory-genomics/) · closes 2027-01-17  
@@ -1781,7 +1784,6 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Computational Biologist — Plant Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/681130/computational-biologist-plant-biology-institute/)  
 - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Genomics Bioinformatician — Plant Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/681395/genomics-bioinformatician-plant-biology-institute/)  
 - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Scientist — Advanced Genome Technologies, Plant Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/681424/scientist-advanced-genome-technologies-plant-biology-institute/) · closes 2026-12-31  
-- 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Scientist — Enzymology, Plant Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/681351/scientist-enzymology-plant-biology-institute/) · closes 2026-12-22  
 - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Scientist — Molecular Biology, Plant Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/681150/scientist-molecular-biology-plant-biology-institute/) · closes 2026-12-07  
 - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Scientist — Plant Metabolic Engineering, Plant Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/681396/scientist-plant-metabolic-engineering-plant-biology-institute/) · closes 2026-12-26  
 - 🏴󠁧󠁢󠁥󠁮󠁧󠁿 [Scientist — Small Molecule Chemist, Plant Biology Institute, Ellison Institute of Technology (EIT), Oxford, Oxfordshire](https://jobs.sciencecareers.org/job/681324/scientist-small-molecule-chemist-plant-biology-institute/)  
