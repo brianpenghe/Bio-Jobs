@@ -22,6 +22,7 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 <details>
 <summary>🌎 North America</summary>
 
+- 🇺🇸 [Visiting Assistant Professor (two years) — Physiology/Organismal Biology, Swarthmore College, Swarthmore, PA](https://jobs.sciencecareers.org/job/681720/visiting-assistant-professor-in-physiology-organismal-biology/)  
 - 🇨🇦 [Tier 2 Canada Research Chair — Molecular and Integrative Physiology, University of Victoria, Victoria, BC](https://www.nature.com/naturecareers/job/12868084/tier-2-canada-research-chair-crc-in-molecular-and-integrative-physiology/)  
 - 🇺🇸 [Assistant / Associate Professor (tenure-track) — Technology-Driven Integrative Physiology or AI-Enabled Cell/Molecular/Genomic Biology, Whitney Laboratory for Marine Bioscience, University of Florida, St. Augustine, FL](https://jobs.sciencecareers.org/job/681709/technology-driven-integrative-physiology-ai-enabled-cell-molecular-and-gen-bio-asst-assoc-prof-/) · closes 2027-01-21  
 - 🇺🇸 [Assistant Professor — Oral Biology, University of Florida, Gainesville, FL (#542262)](https://explore.jobs.ufl.edu/en-us/job/542262)  
@@ -907,6 +908,7 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 <details>
 <summary>🌏 Asia & Oceania</summary>
 
+- 🇨🇳 [Faculty Positions — Chemical Biology, School of Life Sciences, Westlake University, Hangzhou](https://jobs.sciencecareers.org/job/681715/faculty-positions-in-chemical-biology-westlake-university/)  
 - 🇨🇳 [Global Scientist Interdisciplinary Forum — Autumn 2026, Schools of Medicine and Public Health and Emergency Management, Southern University of Science and Technology (SUSTech), Shenzhen](https://www.nature.com/naturecareers/job/12867854/global-scientist-interdisciplinary-forum-autumn-2026/)  
 - 🇹🇼 [Assistant Professor or higher — Graduate Institute of Biotechnology, National Chung Hsing University, Taichung](https://jobs.sciencecareers.org/job/681577/assistant-professor/) · apply before 2027-01-18  
 - 🇯🇵 [Assistant Professor (PI) — interdisciplinary research including life sciences, Frontier Research Institute for Interdisciplinary Sciences, Tohoku University, Sendai](https://recruit2027.fris.tohoku.ac.jp/) · closes 2027-02-01 at noon JST  
@@ -1001,7 +1003,6 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 - 🇸🇬 [Open positions in School of Biological Sciences (Assistant / Associate / Full Professor), Nanyang Technological University (NTU), Singapore](https://jobs.sciencecareers.org/job/678988/open-positions-in-school-of-biological-sciences/)  
 - 🇨🇳 [Global faculty recruitment in artificial intelligence, The Chinese University of Hong Kong, Shenzhen (CUHK-Shenzhen)](https://www.nature.com/naturecareers/job/12857029/global-faculty-recruitment-in-artificial-intelligence-the-chinese-university-of-hong-kong-shenzhen/)  
 - 🇨🇳 [Faculty positions — Center of Bioelectronic Medicine, School of Life Sciences, Westlake University, Hangzhou](https://www.nature.com/naturecareers/job/12856823/faculty-positions-in-center-of-bioelectronic-medicine-school-of-life-sciences-westlake-university/)  
-- 🇨🇳 [Faculty positions in chemical biology, Westlake University, Hangzhou](https://www.nature.com/naturecareers/job/12856824/faculty-positions-in-chemical-biology-westlake-university/)  
 - 🇨🇳 [Join Tsinghua Medicine — faculty recruitment, Tsinghua University School of Medicine, Beijing](https://www.nature.com/naturecareers/job/12859322/join-tsinghua-medicine-transforming-medicine-and-healthcare-for-a-shared-future-/)  
 - 🇨🇳 [Faculty position in biology, Duke Kunshan University, Kunshan, Jiangsu](https://www.nature.com/naturecareers/job/12859371/faculty-position-in-biology/)  
 - 🇨🇳 [Faculty positions — School of AI for Science & School of Electronic and Computer Engineering, Peking University Shenzhen Graduate School (PKUSZ), Shenzhen](https://www.nature.com/naturecareers/job/12859262/faculty-positions-in-school-of-al-for-science-school-of-electronic-and-computer-engineering-pkusz/)  
@@ -1937,6 +1938,7 @@ A curated list of opportunities in biology/medicine/bioinformatics, including ac
 <details>
 <summary>🌎 North America</summary>
 
+- 🇺🇸 [Postdoctoral Scholar – Research Associate — Center for Craniofacial Molecular Biology, University of Southern California, Los Angeles, CA](https://jobs.sciencecareers.org/job/681466/postdoctoral-scholar-research-associate/)  
 - 🇺🇸 [Postdoctoral Researcher — inflammation and leukocyte biology, Department of Pharmacology, Yale School of Medicine, New Haven, CT](https://jobs.sciencecareers.org/job/681670/postdoctoral-researcher-/) · inquire: [dan.wu@yale.edu](mailto:dan.wu@yale.edu)  
 - 🇺🇸 [Cell Science Fellow (three years) — multicellular behavior and computational modeling, Allen Institute, Seattle, WA](https://alleninstitute.org/cell-science/fellowship) · opens 2027-01-01 · closes 2027-02-28  
 - 🇺🇸 [Postdoctoral Research Associate — epigenetics / metabolic disease and pregnancy (Choudhury Lab), Texas A&M University College of Pharmacy, College Station, TX](https://jobs.sciencecareers.org/job/681658/postdoctoral-research-associate-/) · inquire: [drmc@tamu.edu](mailto:drmc@tamu.edu)  
